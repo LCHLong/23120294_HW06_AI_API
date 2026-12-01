@@ -1,0 +1,95 @@
+commit 062dc2b6d5b90e0a2cdbc93e7d92f0d893717ad8
+Author: LCHLong <lechihoanglong7@gmail.com>
+Date:   2026-12-01 11:40:58 +0700
+
+    ci(github-actions): add Newman CI/CD workflow and CI/CD report draft
+
+ .github/workflows/api-tests.yml | 58 +++++++++++++++++++++++++++++++++++++++++
+ reports/cicd_report.md          | 32 +++++++++++++++++++++++
+ 2 files changed, 90 insertions(+)
+
+commit 9567c86d59f564654dd8bceb76f3ab4678256eb1
+Author: LCHLong <lechihoanglong7@gmail.com>
+Date:   2026-12-01 11:40:58 +0700
+
+    docs(reports): add AI test-generator design, AI Audit Report, Main Report, and README
+
+ README.md                               |  49 ++++++++++++++++
+ agent-skill/ai_test_generator_design.md |  96 ++++++++++++++++++++++++++++++++
+ reports/HW06_23120294_Main_Report.md    |  87 +++++++++++++++++++++++++++++
+ reports/HW06_23120294_Main_Report.pdf   | Bin 0 -> 248275 bytes
+ reports/ai_audit_report.md              |  63 +++++++++++++++++++++
+ reports/ai_audit_report.pdf             | Bin 0 -> 203874 bytes
+ 6 files changed, 295 insertions(+)
+
+commit 94558766b4a3bc7b2eb6a6c47682ad648c708c82
+Author: LCHLong <lechihoanglong7@gmail.com>
+Date:   2026-12-01 11:40:58 +0700
+
+    test(newman): add real Newman HTML/JSON reports and documented bug report (BUG-01..19)
+
+ reports/bug_report.md                 |    114 +
+ reports/newman_datadriven_report.html |   3361 +
+ reports/newman_report.html            |  45341 +++++
+ reports/newman_results.json           | 309762 +++++++++++++++++++++++++++++++
+ 4 files changed, 358578 insertions(+)
+
+commit 9b4ee24930cf7f01cba0c877e3a5969d05f5e9b5
+Author: LCHLong <lechihoanglong7@gmail.com>
+Date:   2026-12-01 11:40:58 +0700
+
+    test(postman): add Postman collection, environment, and data-driven suite (X-Student-Id 23120294)
+
+ postman/HW06_23120294_DataDriven_Collection.json   |  115 +
+ postman/HW06_23120294_EShop_API_Collection.json    | 2309 ++++++++++++++++++++
+ .../HW06_23120294_Local.postman_environment.json   |   61 +
+ postman/data/data_driven.json                      |   26 +
+ 4 files changed, 2511 insertions(+)
+
+commit 52ef8073b59da3987ce1ee187da627dbbd60dfcd
+Author: LCHLong <lechihoanglong7@gmail.com>
+Date:   2026-12-01 11:40:57 +0700
+
+    docs(test-cases): add test summary and Excel workbook (120 AI TCs)
+
+ test-cases/HW06_23120294_TestCases.xlsx | Bin 0 -> 31760 bytes
+ test-cases/test_cases_summary.md        |  97 ++++++++++++++++++++++++++++++++
+ 2 files changed, 97 insertions(+)
+
+commit d3b1cd55b8b2042228215a49e861d8bc5096154f
+Author: LCHLong <lechihoanglong7@gmail.com>
+Date:   2026-12-01 11:40:57 +0700
+
+    test(FR-12): add 40 AI-generated API test cases for Access Control
+
+ test-cases/FR-12_test_cases.md | 87 ++++++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 87 insertions(+)
+
+commit 506fdb66a7ab66012e50275ad4013f1b9bebbc86
+Author: LCHLong <lechihoanglong7@gmail.com>
+Date:   2026-12-01 11:40:57 +0700
+
+    test(FR-09): add 40 AI-generated API test cases for Discount Coupons
+
+ test-cases/FR-09_test_cases.md | 87 ++++++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 87 insertions(+)
+
+commit 1890f781c4373eb3a9ce25ac68bcf45703dfd878
+Author: LCHLong <lechihoanglong7@gmail.com>
+Date:   2026-12-01 11:40:57 +0700
+
+    test(FR-01): add 40 AI-generated API test cases for Account Registration
+
+ test-cases/FR-01_test_cases.md | 87 ++++++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 87 insertions(+)
+
+commit 172cc4dc537804296978ce51ad1b81d37f772c4a
+Author: LCHLong <lechihoanglong7@gmail.com>
+Date:   2026-12-01 10:37:32 +0700
+
+    feat: add homework documentation, API testing materials, and test artifacts
+
+ .agents/rules/hw06-long.md   |  13 +++++++++++++
+ 2026.HW06.API Testing_En.pdf | Bin 0 -> 455391 bytes
+ eshop-sut                    |   1 +
+ 3 files changed, 14 insertions(+)

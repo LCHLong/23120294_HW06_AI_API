@@ -1,0 +1,26 @@
+[
+  {
+    "case_id": "DD-01",
+    "coupon_code": "SAVE10",
+    "total_amount": 500000,
+    "expected_status": 200,
+    "expected_discount": 50000,
+    "expected_final": 450000
+  },
+  {
+    "case_id": "DD-02",
+    "coupon_code": "BIGBUY",
+    "total_amount": 600000,
+    "expected_status": 200,
+    "expected_discount": 50000,
+    "expected_final": 550000
+  },
+  {
+    "case_id": "DD-03",
+    "coupon_code": "EXPIRED",
+    "total_amount": 500000,
+    "expected_status": 400,
+    "expected_discount": 0,
+    "expected_final": 500000
+  }
+]

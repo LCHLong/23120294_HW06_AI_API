@@ -1,114 +1,114 @@
-# HW06 Bug Report — EShop SUT (`FR-01`, `FR-09`, `FR-12`)
+# Báo cáo Lỗi (Bug Report) — EShop SUT (`FR-01`, `FR-09`, `FR-12`)
 
-- **Student:** Lê Chí Hoàng Long (`23120294`)
-- **System Under Test (SUT):** EShop (`eshop-sut` Backend API)
-- **Test Execution Tool:** Newman `6.2.3` (`newman-reporter-htmlextra@1.23.1`)
-- **Execution Evidence:**
-  - Main Suite (`postman/HW06_23120294_EShop_API_Collection.json`): `165` requests, `183` assertions (`98` passed, `85` failed), duration `5.5s` (`reports/newman_report.html`)
-  - Data-Driven Suite (`postman/HW06_23120294_DataDriven_Collection.json` + `postman/data/data_driven.json`): `3` iterations, `9` requests, `11` assertions (`10` passed, `1` failed) (`reports/newman_datadriven_report.html`)
-- **Global Header Used:** `X-Student-Id: 23120294`
+- **Sinh viên:** Lê Chí Hoàng Long (`23120294`)
+- **Hệ thống kiểm thử (SUT):** EShop (`eshop-sut` Backend API)
+- **Công cụ thực thi:** Newman `6.2.3` (`newman-reporter-htmlextra@1.23.1`)
+- **Bằng chứng thực thi thực tế:**
+  - Bộ kiểm thử chính (`postman/HW06_23120294_EShop_API_Collection.json`): `165` requests, `183` assertions (`98` passed, `85` failed), thời gian `5.5s` (`reports/newman_report.html`)
+  - Bộ kiểm thử Data-Driven (`postman/HW06_23120294_DataDriven_Collection.json` + `postman/data/data_driven.json`): `3` iterations, `9` requests, `11` assertions (`10` passed, `1` failed) (`reports/newman_datadriven_report.html`)
+- **Header bắt buộc trên mọi request:** `X-Student-Id: 23120294`
 
-> **[HUMAN CHECK REQUIRED] — GitHub Issues & Screenshots (HW06 § 6.5)**
+> **[HUMAN CHECK REQUIRED] — Tạo GitHub Issues & Đính kèm Ảnh chụp màn hình (HW06 § 6.5)**
 >
-> Per HW06 § 6.5, please:
-> - [ ] Create these issues on your **personal public GitHub repository** Issues page.
-> - [ ] Attach a **real screenshot** of the Postman/Newman response or console to each GitHub Issue.
-> - [ ] Record the live GitHub Issue URLs and screenshots in your final submission.
+> Theo yêu cầu HW06 § 6.5, bạn cần thực hiện thủ công:
+> - [ ] Tạo các Issue này trên trang **Issues** của **GitHub repository public cá nhân** của bạn.
+> - [ ] Đính kèm **ảnh chụp màn hình thật** (response hoặc console Postman/Newman) vào từng GitHub Issue.
+> - [ ] Ghi lại đường dẫn Issue và ảnh chụp vào hồ sơ nộp bài.
 
 ---
 
-## Summary of Genuine Bugs Discovered
+## Bảng Tổng hợp Các Lỗi Thật Đã Phát hiện
 
-| Bug ID | API Group | Severity | Endpoint(s) | Summary | Failing TCs |
+| Mã lỗi | Nhóm API | Mức độ | Endpoint | Tóm tắt lỗi | Test Case thất bại |
 |---|---|---|---|---|---|
-| `BUG-01` | `FR-01` | High | `POST /api/register` | Missing input validation on `name`, `email`, `password`, `confirmPassword`, and data types | `TC-FR01-03`..`16`, `22a`, `30`, `35`–`37` |
-| `BUG-02` | `FR-01` | High | `POST /api/register` | Missing duplicate email check (allows re-registering existing and case-variant emails) | `TC-FR01-17`, `18`, `19` |
-| `BUG-03` | `FR-01` | Critical (`SEC-01`) | `POST /api/register`, `POST /api/login` | Plaintext password stored and returned in `POST /api/login` response (`user.password`) | `TC-FR01-20` |
-| `BUG-04` | `FR-01` | Medium (`SEC-07`) | `POST /api/forgot-password` | Weak 4-digit OTP (`resetToken` e.g. `"4219"`) instead of >= 6 digits | `TC-FR01-33c` |
-| `BUG-05` | `FR-01` | Low | `POST /api/register` | Malformed JSON body returns `text/html` Express stack/error page instead of JSON `400` | `TC-FR01-38` |
-| `BUG-06` | `FR-09` | Critical | `POST /api/apply-coupon` | Incorrect percentage discount calculation (`SAVE10` on `500000` returns `discount_amount: -4500000`) | `TC-FR09-01`, `23`, `34`, `35`, `DD-01` |
-| `BUG-07` | `FR-09` | Medium | `POST /api/apply-coupon` | Off-by-one `min_order_amount` boundary (`>` instead of `>=`: exact equality rejected `400`) | `TC-FR09-02`, `05` |
-| `BUG-08` | `FR-09` | High (`SEC-02`) | `POST /api/apply-coupon`, `POST /api/coupon-usage` | Missing JWT authentication enforcement (anonymous & forged JWT requests return `200 OK`) | `TC-FR09-26`, `27`, `33` |
-| `BUG-09` | `FR-09` | High (`SEC-03`) | `GET /api/coupons` | Missing Admin RBAC check (regular `user` token returns `200 OK` instead of `403`) | `TC-FR09-28` |
-| `BUG-10` | `FR-09` | High (`C5`, `SEC-06`) | `POST /api/apply-coupon`, `POST /api/coupon-usage` | `max_uses_per_user` limit not enforced; exhausted user can still apply/record coupon | `TC-FR09-21`, `22`, `25`, `31`, `32` |
-| `BUG-11` | `FR-09` | Medium | `POST /api/apply-coupon` | Fixed discount exceeding `total_amount` produces negative `final_amount` (`-30000`) | `TC-FR09-37` |
-| `BUG-12` | `FR-09` | Medium | `POST /api/admin/coupons`, `DELETE /api/admin/coupons/:id`, `POST /api/coupon-usage` | Missing validation on coupon creation, `500` crash on duplicate `code`, `200` on deleting non-existent `:id`, `200` on usage for non-existent `coupon_id` | `TC-FR09-10`..`17`, `38` |
-| `BUG-13` | `FR-12` | Critical (`SEC-03`) | `/api/admin/*`, `POST/PUT /api/products`, `POST /api/categories` | Missing Admin RBAC enforcement — regular `user` role can read/delete users, import products, and mutate catalog (`200` instead of `403`) | `TC-FR12-11`..`13`, `27`–`29`, `32`, `35` |
-| `BUG-14` | `FR-12` | Critical (`SEC-02`) | `POST /api/products` | Missing authentication middleware — unauthenticated `POST /api/products` succeeds (`200` instead of `401`) | `TC-FR12-25` |
-| `BUG-15` | `FR-12` | Critical (`SEC-06`) | `PUT /api/users/me` | Mass assignment privilege escalation — sending `{"role":"admin"}` elevates user to `admin` | `TC-FR12-16` |
-| `BUG-16` | `FR-12` | High (`FR-19`) | `DELETE /api/admin/users/:id` | Admin self-deletion (`id=1`) allowed (`200`); non-existent/SQLi `:id` (`99999`, `1 OR 1=1`) returns `200` instead of `404`/`400` | `TC-FR12-14`, `18`, `31` |
-| `BUG-17` | `FR-12` | High (`FR-11`) | `GET /api/orders/:id` | Order IDOR — User B can read User A's order (`200` instead of `403`/`404`) | `TC-FR12-20` |
-| `BUG-18` | `FR-12` | High (`FR-10`) | `PUT /api/orders/:id/cancel` | User can cancel an order already in `shipping` state (`200` instead of `400`/`403`) | `TC-FR12-22` |
-| `BUG-19` | `FR-12` | Low (`FR-04`) | `PUT /api/users/me` | Invalid phone format (`"12345"`) accepted with `200 OK` | `TC-FR12-39` |
+| `BUG-01` | `FR-01` | Cao | `POST /api/register` | Thiếu kiểm tra hợp lệ đầu vào cho `name`, `email`, `password`, `confirmPassword` và kiểu dữ liệu | `TC-FR01-03`..`16`, `22a`, `30`, `35`–`37` |
+| `BUG-02` | `FR-01` | Cao | `POST /api/register` | Thiếu kiểm tra trùng email (cho phép đăng ký lại email đã tồn tại và biến thể chữ hoa/thường) | `TC-FR01-17`, `18`, `19` |
+| `BUG-03` | `FR-01` | Nghiêm trọng (`SEC-01`) | `POST /api/register`, `POST /api/login` | Lưu và trả về mật khẩu dạng plaintext trong phản hồi `POST /api/login` (`user.password`) | `TC-FR01-20` |
+| `BUG-04` | `FR-01` | Trung bình (`SEC-07`) | `POST /api/forgot-password` | Sinh mã OTP yếu chỉ có 4 chữ số (`resetToken` ví dụ `"4219"`) thay vì >= 6 chữ số | `TC-FR01-33c` |
+| `BUG-05` | `FR-01` | Thấp | `POST /api/register` | Body JSON sai cú pháp trả về trang lỗi HTML của Express (`text/html`) thay vì JSON `400` | `TC-FR01-38` |
+| `BUG-06` | `FR-09` | Nghiêm trọng | `POST /api/apply-coupon` | Sai công thức tính giảm giá theo phần trăm (`SAVE10` trên `500000` trả về `discount_amount: -4500000`) | `TC-FR09-01`, `23`, `34`, `35`, `DD-01` |
+| `BUG-07` | `FR-09` | Trung bình | `POST /api/apply-coupon` | Lỗi biên `min_order_amount` (`>` thay vì `>=`: giá trị bằng đúng ngưỡng bị từ chối `400`) | `TC-FR09-02`, `05` |
+| `BUG-08` | `FR-09` | Cao (`SEC-02`) | `POST /api/apply-coupon`, `POST /api/coupon-usage` | Thiếu xác thực JWT (request ẩn danh hoặc JWT giả mạo vẫn trả về `200 OK`) | `TC-FR09-26`, `27`, `33` |
+| `BUG-09` | `FR-09` | Cao (`SEC-03`) | `GET /api/coupons` | Thiếu kiểm tra quyền Admin RBAC (token `role='user'` vẫn xem được `200 OK` thay vì `403`) | `TC-FR09-28` |
+| `BUG-10` | `FR-09` | Cao (`C5`, `SEC-06`) | `POST /api/apply-coupon`, `POST /api/coupon-usage` | Không thực thi giới hạn `max_uses_per_user`; user đã dùng hết lượt vẫn áp dụng/ghi nhận được | `TC-FR09-21`, `22`, `25`, `31`, `32` |
+| `BUG-11` | `FR-09` | Trung bình | `POST /api/apply-coupon` | Mã giảm giá cố định lớn hơn `total_amount` gây ra `final_amount` âm (`-30000`) | `TC-FR09-37` |
+| `BUG-12` | `FR-09` | Trung bình | `POST /api/admin/coupons`, `DELETE /api/admin/coupons/:id`, `POST /api/coupon-usage` | Thiếu validation khi tạo coupon, lỗi `500` khi trùng `code`, trả `200` khi xóa `:id` không tồn tại, trả `200` khi ghi nhận usage cho `coupon_id` không tồn tại | `TC-FR09-10`..`17`, `38` |
+| `BUG-13` | `FR-12` | Nghiêm trọng (`SEC-03`) | `/api/admin/*`, `POST/PUT /api/products`, `POST /api/categories` | Thiếu kiểm soát quyền Admin RBAC — tài khoản `role='user'` có thể xem/xóa user, import và sửa đổi sản phẩm/danh mục (`200` thay vì `403`) | `TC-FR12-11`..`13`, `27`–`29`, `32`, `35` |
+| `BUG-14` | `FR-12` | Nghiêm trọng (`SEC-02`) | `POST /api/products` | Thiếu middleware xác thực — gọi `POST /api/products` không cần JWT vẫn thành công (`200` thay vì `401`) | `TC-FR12-25` |
+| `BUG-15` | `FR-12` | Nghiêm trọng (`SEC-06`) | `PUT /api/users/me` | Lỗ hổng leo thang đặc quyền (Mass Assignment) — truyền `{"role":"admin"}` nâng quyền user lên `admin` | `TC-FR12-16` |
+| `BUG-16` | `FR-12` | Cao (`FR-19`) | `DELETE /api/admin/users/:id` | Cho phép Admin tự xóa chính mình (`id=1` trả `200`), và xóa `:id` không tồn tại/SQLi (`99999`, `1 OR 1=1`) vẫn trả `200` thay vì `404`/`400` | `TC-FR12-14`, `18`, `31` |
+| `BUG-17` | `FR-12` | Cao (`FR-11`) | `GET /api/orders/:id` | Lỗ hổng IDOR đơn hàng — User B đọc được chi tiết đơn hàng của User A (`200` thay vì `403`/`404`) | `TC-FR12-20` |
+| `BUG-18` | `FR-12` | Cao (`FR-10`) | `PUT /api/orders/:id/cancel` | Cho phép User hủy đơn hàng đang ở trạng thái `shipping` (`200` thay vì `400`/`403`) | `TC-FR12-22` |
+| `BUG-19` | `FR-12` | Thấp (`FR-04`) | `PUT /api/users/me` | Chấp nhận số điện thoại sai định dạng (`"12345"`) với mã `200 OK` | `TC-FR12-39` |
 
 ---
 
-## Detailed Bug Reports & Draft GitHub Issues
+## Chi tiết Lỗi & Bản nháp GitHub Issues
 
-### BUG-01 & BUG-02: Missing Input Validation & Duplicate Email Check on `POST /api/register` (`FR-01`)
-- **Severity:** High
-- **Related Test Cases:** `TC-FR01-03` .. `TC-FR01-19`, `TC-FR01-22a`, `TC-FR01-30`, `TC-FR01-35` .. `TC-FR01-37`
-- **Steps to Reproduce:**
-  1. Send `POST http://localhost:3000/api/register` with header `X-Student-Id: 23120294` and body `{}` or `{"name":"","email":"invalidemail.com","password":"123","confirmPassword":"456"}`.
-  2. Send `POST http://localhost:3000/api/register` with `email: "test@eshop.com"` (already seeded) or `"TEST@ESHOP.COM"`.
-- **Expected Result:** HTTP `400 Bad Request` (or `409 Conflict` for duplicate email) with JSON `{ "error": "..." }`.
-- **Actual Result:** HTTP `200 OK` with `{"message": "User registered successfully", "id": ...}`.
-- **Draft GitHub Issue Title:** `[BUG][FR-01] POST /api/register lacks input validation and duplicate email check`
+### BUG-01 & BUG-02: Thiếu Validation đầu vào & Kiểm tra trùng Email trên `POST /api/register` (`FR-01`)
+- **Mức độ:** Cao
+- **Test Case liên quan:** `TC-FR01-03` .. `TC-FR01-19`, `TC-FR01-22a`, `TC-FR01-30`, `TC-FR01-35` .. `TC-FR01-37`
+- **Các bước tái hiện:**
+  1. Gửi `POST http://localhost:3000/api/register` với header `X-Student-Id: 23120294` và body `{}` hoặc `{"name":"","email":"invalidemail.com","password":"123","confirmPassword":"456"}`.
+  2. Gửi `POST http://localhost:3000/api/register` với `email: "test@eshop.com"` (đã seed) hoặc `"TEST@ESHOP.COM"`.
+- **Kết quả mong đợi:** HTTP `400 Bad Request` (hoặc `409 Conflict` cho trùng email) kèm JSON `{ "error": "..." }`.
+- **Kết quả thực tế:** HTTP `200 OK` kèm `{"message": "User registered successfully", "id": ...}`.
+- **Tiêu đề GitHub Issue nháp:** `[BUG][FR-01] POST /api/register lacks input validation and duplicate email check`
 
-### BUG-03: Plaintext Password Returned in `POST /api/login` (`FR-01`, `SEC-01`)
-- **Severity:** Critical
-- **Related Test Cases:** `TC-FR01-20`
-- **Steps to Reproduce:**
-  1. Register a user `long.loginflow@example.com` with password `Password123!`.
-  2. Call `POST http://localhost:3000/api/login` with valid credentials.
-- **Expected Result:** `200 OK` with JWT `token` and `user` object omitting `password`.
-- **Actual Result:** `200 OK` returns `user.password: "Password123!"` in plaintext.
-- **Draft GitHub Issue Title:** `[SECURITY][FR-01][SEC-01] Plaintext password exposed in POST /api/login response`
+### BUG-03: Lộ Mật khẩu Plaintext trong `POST /api/login` (`FR-01`, `SEC-01`)
+- **Mức độ:** Nghiêm trọng
+- **Test Case liên quan:** `TC-FR01-20`
+- **Các bước tái hiện:**
+  1. Đăng ký tài khoản `long.loginflow@example.com` với mật khẩu `Password123!`.
+  2. Gọi `POST http://localhost:3000/api/login` với thông tin hợp lệ.
+- **Kết quả mong đợi:** `200 OK` trả về JWT `token` và object `user` không chứa trường `password`.
+- **Kết quả thực tế:** `200 OK` trả về `user.password: "Password123!"` dưới dạng plaintext.
+- **Tiêu đề GitHub Issue nháp:** `[SECURITY][FR-01][SEC-01] Plaintext password exposed in POST /api/login response`
 
-### BUG-04: Weak 4-Digit OTP in `POST /api/forgot-password` (`FR-01`, `SEC-07`)
-- **Severity:** Medium
-- **Related Test Cases:** `TC-FR01-33c`
-- **Steps to Reproduce:** Call `POST http://localhost:3000/api/forgot-password` with `{"email":"long.otp1@example.com"}`.
-- **Expected Result:** `resetToken` has >= 6 digits (`^\d{6,}$`).
-- **Actual Result:** Returned 4-digit `resetToken: "4219"`.
-- **Draft GitHub Issue Title:** `[SECURITY][FR-01][SEC-07] Weak 4-digit OTP generated by POST /api/forgot-password`
+### BUG-04: Mã OTP 4 chữ số yếu trên `POST /api/forgot-password` (`FR-01`, `SEC-07`)
+- **Mức độ:** Trung bình
+- **Test Case liên quan:** `TC-FR01-33c`
+- **Các bước tái hiện:** Gọi `POST http://localhost:3000/api/forgot-password` với `{"email":"long.otp1@example.com"}`.
+- **Kết quả mong đợi:** `resetToken` có >= 6 chữ số (`^\d{6,}$`).
+- **Kết quả thực tế:** Trả về `resetToken` chỉ có 4 chữ số (ví dụ `"4219"`).
+- **Tiêu đề GitHub Issue nháp:** `[SECURITY][FR-01][SEC-07] Weak 4-digit OTP generated by POST /api/forgot-password`
 
-### BUG-06 & BUG-11: Broken Percentage Math & Negative Final Amount on `POST /api/apply-coupon` (`FR-09`)
-- **Severity:** Critical
-- **Related Test Cases:** `TC-FR09-01`, `TC-FR09-23`, `TC-FR09-34`, `TC-FR09-35`, `TC-FR09-37`, `DD-01`
-- **Steps to Reproduce:**
-  1. Call `POST http://localhost:3000/api/apply-coupon` with `{"code":"SAVE10","total_amount":500000}`.
-  2. Call `POST http://localhost:3000/api/apply-coupon` with fixed coupon `50000` on `total_amount: 20000`.
-- **Expected Result:** (1) `discount_amount: 50000`, `final_amount: 450000`; (2) `final_amount` clamped to `>= 0`.
-- **Actual Result:** (1) `discount_amount: -4500000`; (2) `final_amount: -30000`.
-- **Draft GitHub Issue Title:** `[BUG][FR-09] POST /api/apply-coupon computes negative percent discount (-4500000) and negative final_amount (-30000)`
+### BUG-06 & BUG-11: Sai Công thức Giảm giá Phần trăm & Âm Tiền Thanh toán (`FR-09`)
+- **Mức độ:** Nghiêm trọng
+- **Test Case liên quan:** `TC-FR09-01`, `TC-FR09-23`, `TC-FR09-34`, `TC-FR09-35`, `TC-FR09-37`, `DD-01`
+- **Các bước tái hiện:**
+  1. Gọi `POST http://localhost:3000/api/apply-coupon` với `{"code":"SAVE10","total_amount":500000}`.
+  2. Gọi `POST http://localhost:3000/api/apply-coupon` với mã giảm cố định `50000` trên `total_amount: 20000`.
+- **Kết quả mong đợi:** (1) `discount_amount: 50000`, `final_amount: 450000`; (2) `final_amount` được chặn dưới `>= 0`.
+- **Kết quả thực tế:** (1) `discount_amount: -4500000`; (2) `final_amount: -30000`.
+- **Tiêu đề GitHub Issue nháp:** `[BUG][FR-09] POST /api/apply-coupon computes negative percent discount (-4500000) and negative final_amount (-30000)`
 
-### BUG-07, BUG-08, BUG-09, BUG-10, BUG-12: Coupon Boundary, Auth, RBAC, and Usage Limit Bypass (`FR-09`)
-- **Severity:** High
-- **Related Test Cases:** `TC-FR09-02`, `05`, `10`–`17`, `21`, `22`, `25`, `26`–`28`, `31`–`33`, `38`
-- **Observed Failures:**
-  - Exact `total_amount === min_order_amount` (`300000` for `SAVE10`, `500000` for `BIGBUY`) returns `400` (`>` instead of `>=`).
-  - `POST /api/apply-coupon` and `POST /api/coupon-usage` accept unauthenticated requests and forged JWTs (`200 OK`).
-  - `GET /api/coupons` allows `role='user'` (`200 OK` instead of `403`).
-  - `max_uses_per_user` is not enforced; exhausted users can repeatedly apply and record usage (`200 OK`).
-  - `POST /api/admin/coupons` crashes with `500` on duplicate `code` (`SAVE10`) and accepts invalid `type: "cashback"`, `discount_value: 0`, `min_order_amount: -1`, `max_uses_per_user: 0`.
-- **Draft GitHub Issue Title:** `[BUG][FR-09] Coupon endpoints bypass JWT auth, Admin RBAC, min_order_amount boundary, and max_uses_per_user`
+### BUG-07, BUG-08, BUG-09, BUG-10, BUG-12: Lỗi Biên, Xác thực, Phân quyền & Giới hạn Lượt dùng Coupon (`FR-09`)
+- **Mức độ:** Cao
+- **Test Case liên quan:** `TC-FR09-02`, `05`, `10`–`17`, `21`, `22`, `25`, `26`–`28`, `31`–`33`, `38`
+- **Lỗi ghi nhận:**
+  - `total_amount === min_order_amount` (`300000` với `SAVE10`, `500000` với `BIGBUY`) bị trả `400` (so sánh `>` thay vì `>=`).
+  - `POST /api/apply-coupon` và `POST /api/coupon-usage` cho phép request không có JWT hoặc JWT giả (`200 OK`).
+  - `GET /api/coupons` cho phép tài khoản `role='user'` truy cập (`200 OK` thay vì `403`).
+  - `max_uses_per_user` không được kiểm tra; user hết lượt vẫn áp dụng và ghi nhận thêm lượt (`200 OK`).
+  - `POST /api/admin/coupons` crash `500` khi trùng mã `SAVE10`, đồng thời nhận `type: "cashback"`, `discount_value: 0`, `min_order_amount: -1`, `max_uses_per_user: 0`.
+- **Tiêu đề GitHub Issue nháp:** `[BUG][FR-09] Coupon endpoints bypass JWT auth, Admin RBAC, min_order_amount boundary, and max_uses_per_user`
 
-### BUG-13, BUG-14, BUG-15: Critical Access Control & Privilege Escalation Vulnerabilities (`FR-12`)
-- **Severity:** Critical
-- **Related Test Cases:** `TC-FR12-11`–`13`, `16`, `25`, `27`–`29`, `32`, `35`
-- **Observed Failures:**
-  - Regular `user` JWT can call `GET /api/admin/users`, `DELETE /api/admin/users/2`, `POST /api/admin/import-products`, `POST/PUT /api/products`, `POST /api/categories` (`200 OK` instead of `403`).
-  - Unauthenticated `POST /api/products` succeeds (`200 OK` instead of `401`).
-  - `PUT /api/users/me` with `{"role":"admin"}` escalates the user's role to `admin` in the database.
-- **Draft GitHub Issue Title:** `[SECURITY][FR-12] Missing RBAC on /api/admin/* & catalog mutations, unauthenticated POST /api/products, and role mass-assignment`
+### BUG-13, BUG-14, BUG-15: Lỗ hổng Kiểm soát Truy cập & Leo thang Đặc quyền (`FR-12`)
+- **Mức độ:** Nghiêm trọng
+- **Test Case liên quan:** `TC-FR12-11`–`13`, `16`, `25`, `27`–`29`, `32`, `35`
+- **Lỗi ghi nhận:**
+  - JWT `role='user'` gọi được `GET /api/admin/users`, `DELETE /api/admin/users/2`, `POST /api/admin/import-products`, `POST/PUT /api/products`, `POST /api/categories` (`200 OK` thay vì `403`).
+  - `POST /api/products` không cần JWT vẫn tạo được sản phẩm (`200 OK` thay vì `401`).
+  - `PUT /api/users/me` với `{"role":"admin"}` nâng quyền user lên `admin` trong cơ sở dữ liệu.
+- **Tiêu đề GitHub Issue nháp:** `[SECURITY][FR-12] Missing RBAC on /api/admin/* & catalog mutations, unauthenticated POST /api/products, and role mass-assignment`
 
-### BUG-16, BUG-17, BUG-18, BUG-19: Self-Delete, Order IDOR, State Machine, & Phone Validation (`FR-12`)
-- **Severity:** High
-- **Related Test Cases:** `TC-FR12-14`, `18`, `20`, `22`, `31`, `39`
-- **Observed Failures:**
-  - Admin can delete own account (`DELETE /api/admin/users/1` returns `200 OK`), and `DELETE /api/admin/users/99999` / `1 OR 1=1` returns `200 OK` instead of `404`/`400`.
-  - `GET /api/orders/:id` allows User B to read User A's order (`200 OK` IDOR).
-  - `PUT /api/orders/:id/cancel` allows canceling an order in `shipping` state (`200 OK`).
-  - `PUT /api/users/me` accepts invalid phone `"12345"` (`200 OK`).
-- **Draft GitHub Issue Title:** `[BUG][FR-12] Admin self-deletion, Order IDOR, shipping-order cancelation, and missing phone validation`
+### BUG-16, BUG-17, BUG-18, BUG-19: Tự xóa Admin, Order IDOR, Hủy đơn đang giao & Validation SĐT (`FR-12`)
+- **Mức độ:** Cao
+- **Test Case liên quan:** `TC-FR12-14`, `18`, `20`, `22`, `31`, `39`
+- **Lỗi ghi nhận:**
+  - Admin tự xóa được tài khoản của mình (`DELETE /api/admin/users/1` trả `200 OK`), và `DELETE /api/admin/users/99999` / `1 OR 1=1` trả `200 OK` thay vì `404`/`400`.
+  - `GET /api/orders/:id` cho phép User B xem đơn hàng của User A (`200 OK` — IDOR).
+  - `PUT /api/orders/:id/cancel` cho phép hủy đơn hàng đã ở trạng thái `shipping` (`200 OK`).
+  - `PUT /api/users/me` chấp nhận SĐT `"12345"` (`200 OK`).
+- **Tiêu đề GitHub Issue nháp:** `[BUG][FR-12] Admin self-deletion, Order IDOR, shipping-order cancelation, and missing phone validation`

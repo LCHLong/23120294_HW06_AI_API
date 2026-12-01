@@ -15,13 +15,13 @@
 
 ---
 
-> **[HUMAN CHECK REQUIRED] — Student Audit Instructions (Columns 13–15)**
+> **[HUMAN CHECK REQUIRED] — Hướng dẫn Kiểm duyệt của Sinh viên (Cột 13–15)**
 >
-> Per HW06 § 6.2, the student MUST manually audit **every** AI-generated test case below before final submission:
-> - [ ] **`Human_Audit_Status`**: Label each row strictly as `VALID`, `INVALID`, or `INCOMPLETE`.
-> - [ ] **`Human_Audit_Reasoning`**: Explain why the test case is `VALID`, `INVALID`, or `INCOMPLETE` (referencing `eshop-sut/api_specification.md` and `eshop-sut/README.md`).
-> - [ ] **`Human_Corrected_Spec`**: If `INVALID` or `INCOMPLETE`, document the corrected input, expected status, or assertions (leave blank if `VALID`).
-> - [ ] **Extended Test Cases**: After Step 4 is complete, add at least 5 human-authored extended test cases (`TC-FR01-EXT-01` .. `TC-FR01-EXT-05`) that AI missed and explain `Why_AI_Missed`.
+> Theo HW06 § 6.2, sinh viên BẮT BUỘC tự kiểm duyệt **từng** test case do AI sinh bên dưới trước khi nộp bài:
+> - [ ] **`Human_Audit_Status`**: Gán nhãn chính xác là `VALID`, `INVALID`, hoặc `INCOMPLETE`.
+> - [ ] **`Human_Audit_Reasoning`**: Giải thích lý do vì sao test case là `VALID`, `INVALID`, hoặc `INCOMPLETE` (đối chiếu `eshop-sut/api_specification.md` và `eshop-sut/README.md`).
+> - [ ] **`Human_Corrected_Spec`**: Nếu là `INVALID` hoặc `INCOMPLETE`, ghi lại dữ liệu đầu vào, mã trạng thái hoặc assertion đã chỉnh sửa (để trống nếu `VALID`).
+> - [ ] **Test Case Mở rộng**: Tự viết thêm ít nhất 5 test case mở rộng (`TC-FR01-EXT-01` .. `TC-FR01-EXT-05`) mà AI đã bỏ sót và giải thích `Why_AI_Missed`.
 
 ---
 

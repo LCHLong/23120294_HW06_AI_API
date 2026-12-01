@@ -1,3 +1,32 @@
+commit b80dd58170dd73acad60d05018996b72b2d604f8
+Author: LCHLong <lechihoanglong7@gmail.com>
+Date:   2026-12-01 11:45:04 +0700
+
+    docs(vi): translate all reports, README, design notes, and human-check instructions to Vietnamese
+
+ README.md                               |  52 ++++-----
+ agent-skill/ai_test_generator_design.md |  50 ++++-----
+ reports/HW06_23120294_Main_Report.md    | 112 +++++++++----------
+ reports/HW06_23120294_Main_Report.pdf   | Bin 248275 -> 264009 bytes
+ reports/ai_audit_report.md              |  94 ++++++++--------
+ reports/ai_audit_report.pdf             | Bin 203874 -> 222187 bytes
+ reports/bug_report.md                   | 192 ++++++++++++++++----------------
+ reports/cicd_report.md                  |  40 +++----
+ test-cases/FR-01_test_cases.md          |  12 +-
+ test-cases/FR-09_test_cases.md          |  12 +-
+ test-cases/FR-12_test_cases.md          |  12 +-
+ test-cases/test_cases_summary.md        | 110 ++++++------------
+ 12 files changed, 319 insertions(+), 367 deletions(-)
+
+commit 883066653978455b2a97fa11fbf27dccf62e90b2
+Author: LCHLong <lechihoanglong7@gmail.com>
+Date:   2026-12-01 11:40:58 +0700
+
+    docs(git): export step-by-step Git commit log
+
+ reports/git_commit_log.txt | 95 ++++++++++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 95 insertions(+)
+
 commit 062dc2b6d5b90e0a2cdbc93e7d92f0d893717ad8
 Author: LCHLong <lechihoanglong7@gmail.com>
 Date:   2026-12-01 11:40:58 +0700

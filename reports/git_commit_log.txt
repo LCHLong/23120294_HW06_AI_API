@@ -1,6 +1,89 @@
+commit 1af521b02b607590602489c4fe46a9e010bf422a (HEAD -> main)
+Author: LCHLong <lechihoanglong7@gmail.com>
+Date:   Sat Dec 5 00:44:17 2026 +0700
+
+    docs(reports): finalize Main Report, AI Audit PDF, Bug Report links, CI/CD evidence, and README
+
+ README.md                                  |  29 ++++++++++---------
+ reports/HW06_23120294_Main_Report.md       |  44 ++++++++++++++---------------
+ reports/HW06_23120294_Main_Report.pdf      | Bin 264009 -> 589578 bytes
+ reports/ai_audit_report.pdf                | Bin 222187 -> 462969 bytes
+ reports/bug_report.md                      |  16 +++++++----
+ reports/cicd_report.md                     |  18 ++++++------
+ reports/screenshots/ci_run1_passing.png    | Bin 0 -> 434822 bytes
+ reports/screenshots/ci_run2_failing.png    | Bin 0 -> 440566 bytes
+ reports/screenshots/github_issues_page.png | Bin 0 -> 188282 bytes
+ 9 files changed, 55 insertions(+), 52 deletions(-)
+
+commit 8565c47f039e9d0ec2b4a984fc6d5501d880ecfd (origin/main)
+Author: LCHLong <lechihoanglong7@gmail.com>
+Date:   Sat Dec 5 00:36:30 2026 +0700
+
+    ci(github-actions): run data-driven suite for Run 2 (1 failing assertion: BUG-06)
+
+ .github/workflows/api-tests.yml | 8 ++++----
+ 1 file changed, 4 insertions(+), 4 deletions(-)
+
+commit 990403bfa66444d5abb0c9823990f2fb900fd754
+Author: LCHLong <lechihoanglong7@gmail.com>
+Date:   Sat Dec 5 00:32:22 2026 +0700
+
+    ci(github-actions): configure passing smoke suite for Run 1 (green)
+
+ .github/workflows/api-tests.yml | 18 +++++++++---------
+ 1 file changed, 9 insertions(+), 9 deletions(-)
+
+commit 17c8e61493ac1e2ecd179cbdea3f31394590f0e3
+Author: LCHLong <lechihoanglong7@gmail.com>
+Date:   Sat Dec 5 00:32:09 2026 +0700
+
+    test(newman): execute 15 extended TCs with Newman and capture console/HTML screenshots
+
+ postman/HW06_23120294_EShop_API_Collection.json    |  5664 +-
+ reports/newman_datadriven_report.html              |   504 +-
+ reports/newman_report.html                         | 17425 ++--
+ reports/newman_results.json                        | 80049 +++++++++++--------
+ reports/screenshots/newman_datadriven_overview.png |   Bin 0 -> 109553 bytes
+ reports/screenshots/newman_report_overview.png     |   Bin 0 -> 121631 bytes
+ .../screenshots/postman_console_x_student_id.png   |   Bin 0 -> 169050 bytes
+ 7 files changed, 62334 insertions(+), 41308 deletions(-)
+
+commit 9d338fececb27c1250ef65687f146c6e8bbe7e85
+Author: LCHLong <lechihoanglong7@gmail.com>
+Date:   Sat Dec 5 00:32:08 2026 +0700
+
+    docs(agent-skill,audit): add architecture diagram and 284-word AI Critique
+
+ agent-skill/ai_test_generator_design.md   |   8 +++-----
+ agent-skill/ai_test_generator_diagram.png | Bin 0 -> 307062 bytes
+ reports/ai_audit_report.md                |  17 +++++------------
+ 3 files changed, 8 insertions(+), 17 deletions(-)
+
+commit 968fba7f85b5ad6162e09dbd730d8a5803d6c750
+Author: LCHLong <lechihoanglong7@gmail.com>
+Date:   Sat Dec 5 00:32:07 2026 +0700
+
+    audit(test-cases): complete human audit of 120 AI TCs and add 15 extended TCs
+
+ test-cases/FR-01_test_cases.md          |  98 ++++++++++++++++----------------
+ test-cases/FR-09_test_cases.md          |  94 +++++++++++++++---------------
+ test-cases/FR-12_test_cases.md          |  94 +++++++++++++++---------------
+ test-cases/HW06_23120294_TestCases.xlsx | Bin 31760 -> 40853 bytes
+ test-cases/test_cases_summary.md        |  16 +++---
+ 5 files changed, 150 insertions(+), 152 deletions(-)
+
+commit 8b45ab0c2beef01ee5f3afdc2c47c250a2801244
+Author: LCHLong <lechihoanglong7@gmail.com>
+Date:   Tue Dec 1 11:45:05 2026 +0700
+
+    docs(git): update exported Git commit log
+
+ reports/git_commit_log.txt | 29 +++++++++++++++++++++++++++++
+ 1 file changed, 29 insertions(+)
+
 commit b80dd58170dd73acad60d05018996b72b2d604f8
 Author: LCHLong <lechihoanglong7@gmail.com>
-Date:   2026-12-01 11:45:04 +0700
+Date:   Tue Dec 1 11:45:04 2026 +0700
 
     docs(vi): translate all reports, README, design notes, and human-check instructions to Vietnamese
 
@@ -20,7 +103,7 @@ Date:   2026-12-01 11:45:04 +0700
 
 commit 883066653978455b2a97fa11fbf27dccf62e90b2
 Author: LCHLong <lechihoanglong7@gmail.com>
-Date:   2026-12-01 11:40:58 +0700
+Date:   Tue Dec 1 11:40:58 2026 +0700
 
     docs(git): export step-by-step Git commit log
 
@@ -29,7 +112,7 @@ Date:   2026-12-01 11:40:58 +0700
 
 commit 062dc2b6d5b90e0a2cdbc93e7d92f0d893717ad8
 Author: LCHLong <lechihoanglong7@gmail.com>
-Date:   2026-12-01 11:40:58 +0700
+Date:   Tue Dec 1 11:40:58 2026 +0700
 
     ci(github-actions): add Newman CI/CD workflow and CI/CD report draft
 
@@ -39,7 +122,7 @@ Date:   2026-12-01 11:40:58 +0700
 
 commit 9567c86d59f564654dd8bceb76f3ab4678256eb1
 Author: LCHLong <lechihoanglong7@gmail.com>
-Date:   2026-12-01 11:40:58 +0700
+Date:   Tue Dec 1 11:40:58 2026 +0700
 
     docs(reports): add AI test-generator design, AI Audit Report, Main Report, and README
 
@@ -53,7 +136,7 @@ Date:   2026-12-01 11:40:58 +0700
 
 commit 94558766b4a3bc7b2eb6a6c47682ad648c708c82
 Author: LCHLong <lechihoanglong7@gmail.com>
-Date:   2026-12-01 11:40:58 +0700
+Date:   Tue Dec 1 11:40:58 2026 +0700
 
     test(newman): add real Newman HTML/JSON reports and documented bug report (BUG-01..19)
 
@@ -65,7 +148,7 @@ Date:   2026-12-01 11:40:58 +0700
 
 commit 9b4ee24930cf7f01cba0c877e3a5969d05f5e9b5
 Author: LCHLong <lechihoanglong7@gmail.com>
-Date:   2026-12-01 11:40:58 +0700
+Date:   Tue Dec 1 11:40:58 2026 +0700
 
     test(postman): add Postman collection, environment, and data-driven suite (X-Student-Id 23120294)
 
@@ -77,7 +160,7 @@ Date:   2026-12-01 11:40:58 +0700
 
 commit 52ef8073b59da3987ce1ee187da627dbbd60dfcd
 Author: LCHLong <lechihoanglong7@gmail.com>
-Date:   2026-12-01 11:40:57 +0700
+Date:   Tue Dec 1 11:40:57 2026 +0700
 
     docs(test-cases): add test summary and Excel workbook (120 AI TCs)
 
@@ -87,7 +170,7 @@ Date:   2026-12-01 11:40:57 +0700
 
 commit d3b1cd55b8b2042228215a49e861d8bc5096154f
 Author: LCHLong <lechihoanglong7@gmail.com>
-Date:   2026-12-01 11:40:57 +0700
+Date:   Tue Dec 1 11:40:57 2026 +0700
 
     test(FR-12): add 40 AI-generated API test cases for Access Control
 
@@ -96,7 +179,7 @@ Date:   2026-12-01 11:40:57 +0700
 
 commit 506fdb66a7ab66012e50275ad4013f1b9bebbc86
 Author: LCHLong <lechihoanglong7@gmail.com>
-Date:   2026-12-01 11:40:57 +0700
+Date:   Tue Dec 1 11:40:57 2026 +0700
 
     test(FR-09): add 40 AI-generated API test cases for Discount Coupons
 
@@ -105,7 +188,7 @@ Date:   2026-12-01 11:40:57 +0700
 
 commit 1890f781c4373eb3a9ce25ac68bcf45703dfd878
 Author: LCHLong <lechihoanglong7@gmail.com>
-Date:   2026-12-01 11:40:57 +0700
+Date:   Tue Dec 1 11:40:57 2026 +0700
 
     test(FR-01): add 40 AI-generated API test cases for Account Registration
 
@@ -114,7 +197,7 @@ Date:   2026-12-01 11:40:57 +0700
 
 commit 172cc4dc537804296978ce51ad1b81d37f772c4a
 Author: LCHLong <lechihoanglong7@gmail.com>
-Date:   2026-12-01 10:37:32 +0700
+Date:   Tue Dec 1 10:37:32 2026 +0700
 
     feat: add homework documentation, API testing materials, and test artifacts
 

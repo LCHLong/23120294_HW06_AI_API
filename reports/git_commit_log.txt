@@ -1,4 +1,52 @@
-commit 1af521b02b607590602489c4fe46a9e010bf422a (HEAD -> main)
+commit d44d3883a011c41fcb37d774d2d9f58febee9ed9 (HEAD -> main)
+Author: LCHLong <lechihoanglong7@gmail.com>
+Date:   Sat Dec 5 00:55:05 2026 +0700
+
+    docs(issues): split into 19 individual template-compliant GitHub issues (#41..#59) with distinct evidence
+
+ README.md                                  |   2 +-
+ reports/HW06_23120294_Main_Report.md       |   4 ++--
+ reports/bug_report.md                      |  30 ++++++++++++++++++++---------
+ reports/screenshots/github_issues_page.png | Bin 188282 -> 179238 bytes
+ 4 files changed, 24 insertions(+), 12 deletions(-)
+
+commit 7a6fd2f1b21ae5c2bf1141923c01920465c6f5f5 (origin/main)
+Author: LCHLong <lechihoanglong7@gmail.com>
+Date:   Sat Dec 5 00:51:12 2026 +0700
+
+    docs(screenshots): add 19 distinct bug evidence screenshots (BUG-01..19)
+
+ reports/screenshots/bugs/BUG-01.png | Bin 0 -> 81610 bytes
+ reports/screenshots/bugs/BUG-02.png | Bin 0 -> 82510 bytes
+ reports/screenshots/bugs/BUG-03.png | Bin 0 -> 76215 bytes
+ reports/screenshots/bugs/BUG-04.png | Bin 0 -> 74721 bytes
+ reports/screenshots/bugs/BUG-05.png | Bin 0 -> 154441 bytes
+ reports/screenshots/bugs/BUG-06.png | Bin 0 -> 96454 bytes
+ reports/screenshots/bugs/BUG-07.png | Bin 0 -> 92138 bytes
+ reports/screenshots/bugs/BUG-08.png | Bin 0 -> 81876 bytes
+ reports/screenshots/bugs/BUG-09.png | Bin 0 -> 107187 bytes
+ reports/screenshots/bugs/BUG-10.png | Bin 0 -> 97091 bytes
+ reports/screenshots/bugs/BUG-11.png | Bin 0 -> 91043 bytes
+ reports/screenshots/bugs/BUG-12.png | Bin 0 -> 98514 bytes
+ reports/screenshots/bugs/BUG-13.png | Bin 0 -> 107175 bytes
+ reports/screenshots/bugs/BUG-14.png | Bin 0 -> 72686 bytes
+ reports/screenshots/bugs/BUG-15.png | Bin 0 -> 77637 bytes
+ reports/screenshots/bugs/BUG-16.png | Bin 0 -> 77353 bytes
+ reports/screenshots/bugs/BUG-17.png | Bin 0 -> 87109 bytes
+ reports/screenshots/bugs/BUG-18.png | Bin 0 -> 79992 bytes
+ reports/screenshots/bugs/BUG-19.png | Bin 0 -> 88305 bytes
+ 19 files changed, 0 insertions(+), 0 deletions(-)
+
+commit 27374f63b46e0979c4e93a33d4459b9df4e6c216
+Author: LCHLong <lechihoanglong7@gmail.com>
+Date:   Sat Dec 5 00:44:23 2026 +0700
+
+    docs(git): export final Git commit log
+
+ reports/git_commit_log.txt | 105 ++++++++++++++++++++++++++++++++++++++++-----
+ 1 file changed, 94 insertions(+), 11 deletions(-)
+
+commit 1af521b02b607590602489c4fe46a9e010bf422a
 Author: LCHLong <lechihoanglong7@gmail.com>
 Date:   Sat Dec 5 00:44:17 2026 +0700
 
@@ -15,7 +63,7 @@ Date:   Sat Dec 5 00:44:17 2026 +0700
  reports/screenshots/github_issues_page.png | Bin 0 -> 188282 bytes
  9 files changed, 55 insertions(+), 52 deletions(-)
 
-commit 8565c47f039e9d0ec2b4a984fc6d5501d880ecfd (origin/main)
+commit 8565c47f039e9d0ec2b4a984fc6d5501d880ecfd
 Author: LCHLong <lechihoanglong7@gmail.com>
 Date:   Sat Dec 5 00:36:30 2026 +0700
 

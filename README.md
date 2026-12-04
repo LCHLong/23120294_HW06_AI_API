@@ -4,7 +4,7 @@
 - **Hệ thống kiểm thử (SUT):** EShop (`https://github.com/ttbhanh/eshop-sut`)
 - **3 API phụ trách:** `FR-01` (Đăng ký tài khoản), `FR-09` (Mã giảm giá), `FR-12` (Kiểm soát truy cập)
 - **Link GitHub Repository công khai:** https://github.com/LCHLong/23120294_HW06_AI_API
-- **Link GitHub Bug Issues (SUT):** https://github.com/KTPM2026/HW06/issues (#41–#47)
+- **Link GitHub Bug Issues (SUT):** https://github.com/KTPM2026/HW06/issues (`#41`–`#59`, mỗi bug 1 issue riêng)
 
 ---
 

@@ -8,16 +8,28 @@
   - Bộ kiểm thử Data-Driven (`postman/HW06_23120294_DataDriven_Collection.json` + `postman/data/data_driven.json`): `3` iterations, `9` requests, `11` assertions (`10` passed, `1` failed) (`reports/newman_datadriven_report.html`)
 - **Header bắt buộc trên mọi request:** `X-Student-Id: 23120294`
 
-> **GitHub Issues Đã Tạo trên `https://github.com/KTPM2026/HW06/issues` (HW06 § 6.5)**
+> **GitHub Issues Đã Tạo trên `https://github.com/KTPM2026/HW06/issues` (HW06 § 6.5 — 1 Issue / 1 Bug, đúng Template)**
 >
-> - [x] Issue #41 (`BUG-01`, `BUG-02`): https://github.com/KTPM2026/HW06/issues/41
-> - [x] Issue #42 (`BUG-03`): https://github.com/KTPM2026/HW06/issues/42
-> - [x] Issue #43 (`BUG-04`): https://github.com/KTPM2026/HW06/issues/43
-> - [x] Issue #44 (`BUG-06`, `BUG-11`): https://github.com/KTPM2026/HW06/issues/44
-> - [x] Issue #45 (`BUG-07..10`, `BUG-12`): https://github.com/KTPM2026/HW06/issues/45
-> - [x] Issue #46 (`BUG-13..15`): https://github.com/KTPM2026/HW06/issues/46
-> - [x] Issue #47 (`BUG-16..19`): https://github.com/KTPM2026/HW06/issues/47
-> - [x] Ảnh chụp trang Issues & bằng chứng Newman: `reports/screenshots/github_issues_page.png`, `reports/screenshots/newman_report_overview.png`, `reports/screenshots/newman_datadriven_overview.png`
+> - [x] `BUG-01` → Issue #41: https://github.com/KTPM2026/HW06/issues/41 (`reports/screenshots/bugs/BUG-01.png`)
+> - [x] `BUG-02` → Issue #42: https://github.com/KTPM2026/HW06/issues/42 (`reports/screenshots/bugs/BUG-02.png`)
+> - [x] `BUG-03` → Issue #43: https://github.com/KTPM2026/HW06/issues/43 (`reports/screenshots/bugs/BUG-03.png`)
+> - [x] `BUG-04` → Issue #44: https://github.com/KTPM2026/HW06/issues/44 (`reports/screenshots/bugs/BUG-04.png`)
+> - [x] `BUG-05` → Issue #45: https://github.com/KTPM2026/HW06/issues/45 (`reports/screenshots/bugs/BUG-05.png`)
+> - [x] `BUG-06` → Issue #46: https://github.com/KTPM2026/HW06/issues/46 (`reports/screenshots/bugs/BUG-06.png`)
+> - [x] `BUG-07` → Issue #47: https://github.com/KTPM2026/HW06/issues/47 (`reports/screenshots/bugs/BUG-07.png`)
+> - [x] `BUG-08` → Issue #48: https://github.com/KTPM2026/HW06/issues/48 (`reports/screenshots/bugs/BUG-08.png`)
+> - [x] `BUG-09` → Issue #49: https://github.com/KTPM2026/HW06/issues/49 (`reports/screenshots/bugs/BUG-09.png`)
+> - [x] `BUG-10` → Issue #50: https://github.com/KTPM2026/HW06/issues/50 (`reports/screenshots/bugs/BUG-10.png`)
+> - [x] `BUG-11` → Issue #51: https://github.com/KTPM2026/HW06/issues/51 (`reports/screenshots/bugs/BUG-11.png`)
+> - [x] `BUG-12` → Issue #52: https://github.com/KTPM2026/HW06/issues/52 (`reports/screenshots/bugs/BUG-12.png`)
+> - [x] `BUG-13` → Issue #53: https://github.com/KTPM2026/HW06/issues/53 (`reports/screenshots/bugs/BUG-13.png`)
+> - [x] `BUG-14` → Issue #54: https://github.com/KTPM2026/HW06/issues/54 (`reports/screenshots/bugs/BUG-14.png`)
+> - [x] `BUG-15` → Issue #55: https://github.com/KTPM2026/HW06/issues/55 (`reports/screenshots/bugs/BUG-15.png`)
+> - [x] `BUG-16` → Issue #56: https://github.com/KTPM2026/HW06/issues/56 (`reports/screenshots/bugs/BUG-16.png`)
+> - [x] `BUG-17` → Issue #57: https://github.com/KTPM2026/HW06/issues/57 (`reports/screenshots/bugs/BUG-17.png`)
+> - [x] `BUG-18` → Issue #58: https://github.com/KTPM2026/HW06/issues/58 (`reports/screenshots/bugs/BUG-18.png`)
+> - [x] `BUG-19` → Issue #59: https://github.com/KTPM2026/HW06/issues/59 (`reports/screenshots/bugs/BUG-19.png`)
+> - [x] Ảnh chụp trang Issues: `reports/screenshots/github_issues_page.png`
 
 ---
 

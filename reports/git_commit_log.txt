@@ -1,4 +1,40 @@
-commit e716e1d21a565b22b071ba32bed1627de02e6537 (HEAD -> main)
+commit aca1800cb5745114bedd6ff5e8e510bce92c3bd6 (HEAD -> main)
+Author: LCHLong <lechihoanglong7@gmail.com>
+Date:   Sat Dec 5 01:35:16 2026 +0700
+
+    docs(screenshots): update BUG-01..19 with cropped Newman HTML failure cards
+
+ reports/screenshots/bugs/BUG-01.png | Bin 81610 -> 27459 bytes
+ reports/screenshots/bugs/BUG-02.png | Bin 82510 -> 30115 bytes
+ reports/screenshots/bugs/BUG-03.png | Bin 76215 -> 27468 bytes
+ reports/screenshots/bugs/BUG-04.png | Bin 74721 -> 30353 bytes
+ reports/screenshots/bugs/BUG-05.png | Bin 154441 -> 33899 bytes
+ reports/screenshots/bugs/BUG-06.png | Bin 96454 -> 34648 bytes
+ reports/screenshots/bugs/BUG-07.png | Bin 92138 -> 35894 bytes
+ reports/screenshots/bugs/BUG-08.png | Bin 81876 -> 36310 bytes
+ reports/screenshots/bugs/BUG-09.png | Bin 107187 -> 35123 bytes
+ reports/screenshots/bugs/BUG-10.png | Bin 97091 -> 36936 bytes
+ reports/screenshots/bugs/BUG-11.png | Bin 91043 -> 35024 bytes
+ reports/screenshots/bugs/BUG-12.png | Bin 98514 -> 32831 bytes
+ reports/screenshots/bugs/BUG-13.png | Bin 107175 -> 29333 bytes
+ reports/screenshots/bugs/BUG-14.png | Bin 72686 -> 30261 bytes
+ reports/screenshots/bugs/BUG-15.png | Bin 77637 -> 32294 bytes
+ reports/screenshots/bugs/BUG-16.png | Bin 77353 -> 30503 bytes
+ reports/screenshots/bugs/BUG-17.png | Bin 87109 -> 31590 bytes
+ reports/screenshots/bugs/BUG-18.png | Bin 79992 -> 30528 bytes
+ reports/screenshots/bugs/BUG-19.png | Bin 88305 -> 32099 bytes
+ 19 files changed, 0 insertions(+), 0 deletions(-)
+
+commit 7b8cf583568ea8cb5acbc9499af88e035f34b578 (origin/main)
+Author: LCHLong <lechihoanglong7@gmail.com>
+Date:   Sat Dec 5 01:25:13 2026 +0700
+
+    docs(git): update git commit log
+
+ reports/git_commit_log.txt | 22 ++++++++++++++++++++--
+ 1 file changed, 20 insertions(+), 2 deletions(-)
+
+commit e716e1d21a565b22b071ba32bed1627de02e6537
 Author: LCHLong <lechihoanglong7@gmail.com>
 Date:   Sat Dec 5 01:25:12 2026 +0700
 
@@ -7,7 +43,7 @@ Date:   Sat Dec 5 01:25:12 2026 +0700
  .../screenshots/postman_console_x_student_id.png   | Bin 169050 -> 279229 bytes
  1 file changed, 0 insertions(+), 0 deletions(-)
 
-commit 810bccdfb50a038be1d30143ff492bbfd454bd07 (origin/main)
+commit 810bccdfb50a038be1d30143ff492bbfd454bd07
 Author: LCHLong <lechihoanglong7@gmail.com>
 Date:   Sat Dec 5 01:23:18 2026 +0700
 

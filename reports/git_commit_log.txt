@@ -1,4 +1,24 @@
-commit d44d3883a011c41fcb37d774d2d9f58febee9ed9 (HEAD -> main)
+commit 1989506815f39acd5191a324feb90348eab10de0 (HEAD -> main)
+Author: LCHLong <lechihoanglong7@gmail.com>
+Date:   Sat Dec 5 01:23:17 2026 +0700
+
+    docs(score): update self-assessed grade to 100/100
+
+ README.md                             |  12 ++++++------
+ reports/HW06_23120294_Main_Report.md  |   2 +-
+ reports/HW06_23120294_Main_Report.pdf | Bin 589578 -> 601302 bytes
+ 3 files changed, 7 insertions(+), 7 deletions(-)
+
+commit 56c25c08dd9869b0488a43bb48da81ffe96546ea (origin/main)
+Author: LCHLong <lechihoanglong7@gmail.com>
+Date:   Sat Dec 5 00:56:00 2026 +0700
+
+    docs(git): update exported Git commit log
+
+ reports/git_commit_log.txt | 52 ++++++++++++++++++++++++++++++++++++++++++++--
+ 1 file changed, 50 insertions(+), 2 deletions(-)
+
+commit d44d3883a011c41fcb37d774d2d9f58febee9ed9
 Author: LCHLong <lechihoanglong7@gmail.com>
 Date:   Sat Dec 5 00:55:05 2026 +0700
 
@@ -10,7 +30,7 @@ Date:   Sat Dec 5 00:55:05 2026 +0700
  reports/screenshots/github_issues_page.png | Bin 188282 -> 179238 bytes
  4 files changed, 24 insertions(+), 12 deletions(-)
 
-commit 7a6fd2f1b21ae5c2bf1141923c01920465c6f5f5 (origin/main)
+commit 7a6fd2f1b21ae5c2bf1141923c01920465c6f5f5
 Author: LCHLong <lechihoanglong7@gmail.com>
 Date:   Sat Dec 5 00:51:12 2026 +0700
 

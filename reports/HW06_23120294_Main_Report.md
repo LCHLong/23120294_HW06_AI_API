@@ -84,4 +84,4 @@ Tổng cộng **19 lỗi/lỗ hổng bảo mật thật** (`BUG-01` .. `BUG-19`)
 - [x] Viết đoạn AI Critique (284 từ) trong `reports/ai_audit_report.md` và xuất lại file PDF.
 - [x] Push lên GitHub repo public (`https://github.com/LCHLong/23120294_HW06_AI_API`), tạo 19 GitHub Issues riêng lẻ (`#41`–`#59`) trên `https://github.com/KTPM2026/HW06/issues` đúng template kèm 19 ảnh chụp bằng chứng riêng (`BUG-01.png`..`BUG-19.png`), và chạy 2 lượt GitHub Actions (Run 1 pass, Run 2 có 1 test fail `BUG-06`) trong `reports/cicd_report.md`.
 - [x] Chụp ảnh console hiển thị `X-Student-Id: 23120294` (`reports/screenshots/postman_console_x_student_id.png`).
-- [x] Điền điểm tự đánh giá (`096 / 100`) vào `README.md` và đóng gói `23120294_HW06_AI_API_096.zip`.
+- [x] Điền điểm tự đánh giá (`100 / 100`) vào `README.md` và đóng gói `23120294_HW06_AI_API_100.zip`.

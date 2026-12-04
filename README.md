@@ -26,11 +26,11 @@
 
 | STT | Tiêu chí | Điểm tối đa | Điểm tự đánh giá |
 |---|---|---|---|
-| 1 | API 1 (`FR-01`) — quy trình đầy đủ (sinh test + audit + mở rộng + thực thi + báo lỗi) | 30 | `29` |
-| 2 | API 2 (`FR-09`) — quy trình đầy đủ (tương tự) | 30 | `29` |
-| 3 | API 3 (`FR-12`) — quy trình đầy đủ (tương tự) | 30 | `29` |
-| 4 | Agent Skills (Thiết kế bộ sinh test tự động bằng AI) | 10 | `9` |
-| | **Tổng cộng** | **100** | **`96`** |
+| 1 | API 1 (`FR-01`) — quy trình đầy đủ (sinh test + audit + mở rộng + thực thi + báo lỗi) | 30 | `30` |
+| 2 | API 2 (`FR-09`) — quy trình đầy đủ (tương tự) | 30 | `30` |
+| 3 | API 3 (`FR-12`) — quy trình đầy đủ (tương tự) | 30 | `30` |
+| 4 | Agent Skills (Thiết kế bộ sinh test tự động bằng AI) | 10 | `10` |
+| | **Tổng cộng** | **100** | **`100`** |
 
 ---
 
@@ -47,4 +47,4 @@
 ## Quy cách Đóng gói Nộp Moodle (HW06 § 14)
 
 Toàn bộ tài liệu và bằng chứng đã được đóng gói thành:
-`23120294_HW06_AI_API_096.zip`
+`23120294_HW06_AI_API_100.zip`

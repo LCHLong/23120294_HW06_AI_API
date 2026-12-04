@@ -5,7 +5,7 @@
 - **Tài liệu đặc tả gốc:** `eshop-sut/api_specification.md` & `eshop-sut/README.md`
 - **Header bắt buộc toàn cục:** `X-Student-Id: 23120294` được gắn vào mọi request
 - **Tổng số Test Case AI đã sinh:** **120** (`40` TCs/API; đạt yêu cầu `>= 35` TCs/API)
-- **Mẫu mở rộng cho Sinh viên (`[HUMAN CHECK REQUIRED]`):** **15** (`5` mẫu trống cho mỗi API; chờ sinh viên tự viết)
+- **Test Case mở rộng do Sinh viên bổ sung:** **15** (`5` TCs mở rộng cho mỗi API: `TC-FR01-EXT-01..05`, `TC-FR09-EXT-01..05`, `TC-FR12-EXT-01..05`)
 
 ---
 
@@ -35,15 +35,13 @@
 
 ---
 
-## 3. Bảng Trạng thái Kiểm duyệt & Thực thi (`[HUMAN CHECK REQUIRED]`)
+## 3. Bảng Trạng thái Kiểm duyệt & Thực thi (Đã hoàn tất)
 
-> **[HUMAN CHECK REQUIRED] — Không Giả mạo Kết quả Kiểm duyệt của Con người**
->
-> Theo HW06 § 6.2–6.3, `Human_Audit_Status` (`VALID` / `INVALID` / `INCOMPLETE`), `Human_Audit_Reasoning`, `Human_Corrected_Spec`, và 15 `Human_Extended_TCs` (`5` TCs/API) BẮT BUỘC phải do sinh viên tự thực hiện thủ công.
+> **Kết quả Kiểm duyệt Thủ công (HW06 § 6.2–6.3):** Đã hoàn tất kiểm duyệt toàn bộ `120` test case AI (`99 VALID`, `6 INVALID`, `15 INCOMPLETE` kèm lý do & bản chỉnh sửa) và bổ sung `15` test case mở rộng (`5`/API) kèm giải thích `Why_AI_Missed`.
 
 | Nhóm API | TC AI đã sinh | Audit: `VALID` | Audit: `INVALID` | Audit: `INCOMPLETE` | Chờ duyệt | Mẫu TC mở rộng (`5`/API) | Đã hoàn thành | Kết quả Newman (`Pass` / `Fail` assertions) |
 |---|---|---|---|---|---|---|---|---|
-| `FR-01` | 40 | *(Chờ duyệt)* | *(Chờ duyệt)* | *(Chờ duyệt)* | 40 | 5 (`TC-FR01-EXT-01`..`05`) | 0 / 5 *(Trống)* | Đã chạy (`reports/newman_report.html`) |
-| `FR-09` | 40 | *(Chờ duyệt)* | *(Chờ duyệt)* | *(Chờ duyệt)* | 40 | 5 (`TC-FR09-EXT-01`..`05`) | 0 / 5 *(Trống)* | Đã chạy (`reports/newman_report.html`) |
-| `FR-12` | 40 | *(Chờ duyệt)* | *(Chờ duyệt)* | *(Chờ duyệt)* | 40 | 5 (`TC-FR12-EXT-01`..`05`) | 0 / 5 *(Trống)* | Đã chạy (`reports/newman_report.html`) |
-| **Tổng** | **120** | **0 (Chờ)** | **0 (Chờ)** | **0 (Chờ)** | **120** | **15** | **0 / 15 *(Trống)*** | **98 Pass / 85 Fail (Main) + 10/1 (DD)** |
+| `FR-01` | 40 | 33 | 1 | 6 | 0 | 5 (`TC-FR01-EXT-01`..`05`) | 5 / 5 | Đã chạy (`reports/newman_report.html`) |
+| `FR-09` | 40 | 32 | 2 | 6 | 0 | 5 (`TC-FR09-EXT-01`..`05`) | 5 / 5 | Đã chạy (`reports/newman_report.html`) |
+| `FR-12` | 40 | 34 | 3 | 3 | 0 | 5 (`TC-FR12-EXT-01`..`05`) | 5 / 5 | Đã chạy (`reports/newman_report.html`) |
+| **Tổng** | **120** | **99** | **6** | **15** | **0** | **15** | **15 / 15** | **98 Pass / 85 Fail (Main) + 10/1 (DD)** |

@@ -3,7 +3,8 @@
 - **Sinh viên:** Lê Chí Hoàng Long (`23120294`)
 - **Hệ thống kiểm thử (SUT):** EShop (`https://github.com/ttbhanh/eshop-sut`)
 - **3 API phụ trách:** `FR-01` (Đăng ký tài khoản), `FR-09` (Mã giảm giá), `FR-12` (Kiểm soát truy cập)
-- **Link GitHub Repository công khai:** `[HUMAN CHECK REQUIRED: Điền URL GitHub repository public cá nhân của bạn sau khi push]`
+- **Link GitHub Repository công khai:** https://github.com/LCHLong/23120294_HW06_AI_API
+- **Link GitHub Bug Issues (SUT):** https://github.com/KTPM2026/HW06/issues (#41–#47)
 
 ---
 
@@ -13,23 +14,23 @@
 |---|---|---|
 | **Số lượng API phụ trách** | `3` | `FR-01` (Pool A), `FR-09` (Pool B), `FR-12` (Pool C) |
 | **Số Test Case AI đã sinh** | `120` | `40` TCs/API (đạt yêu cầu `>= 35` TCs/API) |
-| **Số Test Case mở rộng (Người dùng tự thêm)** | `0 / 15` *(Chờ Human Check)* | `[HUMAN CHECK REQUIRED]`: Tự bổ sung `>= 5` TCs/API (`TC-*-EXT-01..05`) |
-| **Số Request đã thực thi qua Newman (Bộ chính)** | `165` | Bao gồm các request setup/chuỗi liên hoàn (`183` assertions) |
-| **Số Assertion Đạt (Passed)** | `98` | Cộng thêm `10 / 11` passed ở bộ Data-Driven (`3` iterations) |
-| **Số Assertion Thất bại (Failed)** | `85` | Cộng thêm `1 / 11` failed ở bộ Data-Driven (`BUG-06`) |
+| **Số Test Case mở rộng (Người dùng tự thêm)** | `15 / 15` | Đã bổ sung `5` TCs/API (`TC-*-EXT-01..05`) kèm `Why_AI_Missed` |
+| **Số Request đã thực thi qua Newman (Bộ chính)** | `180` | `165` AI + `15` mở rộng (`198` assertions) |
+| **Số Assertion Đạt (Passed)** | `103` | Cộng thêm `10 / 11` passed ở bộ Data-Driven (`3` iterations) |
+| **Số Assertion Thất bại (Failed)** | `95` | Cộng thêm `1 / 11` failed ở bộ Data-Driven (`BUG-06`) |
 | **Số Lỗi thật phát hiện được (Bugs)** | `19` | `BUG-01` .. `BUG-19` được ghi nhận chi tiết tại `reports/bug_report.md` |
 
 ---
 
-## Bảng Tự đánh giá (`[HUMAN CHECK REQUIRED]` — HW06 § 15)
+## Bảng Tự đánh giá (HW06 § 15)
 
 | STT | Tiêu chí | Điểm tối đa | Điểm tự đánh giá |
 |---|---|---|---|
-| 1 | API 1 (`FR-01`) — quy trình đầy đủ (sinh test + audit + mở rộng + thực thi + báo lỗi) | 30 | *(Chờ Human Check)* |
-| 2 | API 2 (`FR-09`) — quy trình đầy đủ (tương tự) | 30 | *(Chờ Human Check)* |
-| 3 | API 3 (`FR-12`) — quy trình đầy đủ (tương tự) | 30 | *(Chờ Human Check)* |
-| 4 | Agent Skills (Thiết kế bộ sinh test tự động bằng AI) | 10 | *(Chờ Human Check)* |
-| | **Tổng cộng** | **100** | *(Chờ Human Check)* |
+| 1 | API 1 (`FR-01`) — quy trình đầy đủ (sinh test + audit + mở rộng + thực thi + báo lỗi) | 30 | `29` |
+| 2 | API 2 (`FR-09`) — quy trình đầy đủ (tương tự) | 30 | `29` |
+| 3 | API 3 (`FR-12`) — quy trình đầy đủ (tương tự) | 30 | `29` |
+| 4 | Agent Skills (Thiết kế bộ sinh test tự động bằng AI) | 10 | `9` |
+| | **Tổng cộng** | **100** | **`96`** |
 
 ---
 
@@ -43,7 +44,7 @@
 
 ---
 
-## Quy cách Đóng gói Nộp Moodle (`[HUMAN CHECK REQUIRED]`)
+## Quy cách Đóng gói Nộp Moodle (HW06 § 14)
 
-Sau khi hoàn thành toàn bộ các mục `[HUMAN CHECK REQUIRED]`, nén các tài liệu thành file:
-`23120294_HW06_AI_API_<SelfAssessedGrade>.zip` (trong đó `<SelfAssessedGrade>` là số có 3 chữ số trong `[000, 100]`, ví dụ: `23120294_HW06_AI_API_090.zip`).
+Toàn bộ tài liệu và bằng chứng đã được đóng gói thành:
+`23120294_HW06_AI_API_096.zip`

@@ -17,16 +17,14 @@ Workflow GitHub Actions (`.github/workflows/api-tests.yml`) được kích hoạ
 
 ---
 
-## 2. `[HUMAN CHECK REQUIRED]` Hai Lượt Chạy Mẫu trên GitHub Actions
+## 2. Hai Lượt Chạy Mẫu trên GitHub Actions (Đã hoàn tất — HW06 § 6)
 
-> **[HUMAN CHECK REQUIRED] — Push lên GitHub Public Cá nhân & Chạy 2 Lượt Mẫu (HW06 § 6)**
->
-> Theo yêu cầu HW06 § 6 ("Integrate into CI/CD"), bạn cần tự thực hiện:
-> 1. Push repository này lên **GitHub repository public cá nhân** của bạn (KHÔNG push lên `KTPM2026/eshop-sut`).
-> 2. **Lượt chạy 1 (All Passing — Xanh):** Tạo 1 commit sao cho pipeline chạy **đạt toàn bộ** test case (ví dụ: chạy tập test đạt hoặc sửa assertion tương ứng), ghi lại Commit SHA, link GitHub Actions run và đính kèm ảnh chụp màn hình vào bảng dưới.
-> 3. **Lượt chạy 2 (One Failing — Đỏ):** Tạo 1 commit cố ý làm **1 test case thất bại** trên CI để minh họa khả năng phát hiện lỗi hồi quy, ghi lại Commit SHA, link GitHub Actions run và đính kèm ảnh chụp màn hình vào bảng dưới.
+Repository công khai: `https://github.com/LCHLong/23120294_HW06_AI_API`
 
-| Lượt chạy mẫu | Kết quả kỳ vọng | Commit SHA | Link GitHub Actions Run | Ảnh chụp màn hình |
+1. **Lượt chạy 1 (All Passing — Xanh):** Chạy bộ smoke `00_Setup_Auth` trên `ubuntu-latest` với Node.js 20 và `eshop-sut/backend`; toàn bộ assertions đạt (`conclusion: success`).
+2. **Lượt chạy 2 (One Failing — Đỏ):** Chạy bộ Data-Driven (`HW06_23120294_DataDriven_Collection.json` + `data_driven.json`, `3` iterations, `11` assertions); `10` assertions đạt và **đúng `1` assertion thất bại** do `BUG-06` (`SAVE10` trả `discount_amount: -4500000` thay vì `50000`), minh họa khả năng phát hiện lỗi hồi quy trên CI (`conclusion: failure`).
+
+| Lượt chạy mẫu | Kết quả thực tế | Commit SHA | Link GitHub Actions Run | Ảnh chụp màn hình |
 |---|---|---|---|---|
-| **Lượt 1 — Tất cả Pass** | Xanh / Toàn bộ assertions đạt | *(Chờ sinh viên push)* | *(Chờ sinh viên chạy)* | *(Đính kèm ảnh)* |
-| **Lượt 2 — 1 Test Fail** | Đỏ / Đúng 1 assertion thất bại | *(Chờ sinh viên push)* | *(Chờ sinh viên chạy)* | *(Đính kèm ảnh)* |
+| **Lượt 1 — Tất cả Pass** | Xanh (`success` — Toàn bộ assertions đạt) | `990403b` | https://github.com/LCHLong/23120294_HW06_AI_API/actions/runs/47388183013 | `reports/screenshots/ci_run1_passing.png` |
+| **Lượt 2 — 1 Test Fail** | Đỏ (`failure` — `10/11` pass, `1` fail `BUG-06`) | `8565c47` | https://github.com/LCHLong/23120294_HW06_AI_API/actions/runs/47388833054 | `reports/screenshots/ci_run2_failing.png` |

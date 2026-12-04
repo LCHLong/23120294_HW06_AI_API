@@ -4,7 +4,7 @@
 - **MSSV:** `23120294`
 - **Môn học:** Kiểm thử Phần mềm — HW06 (`HW06-AI`)
 - **Hệ thống kiểm thử (SUT):** EShop (`https://github.com/ttbhanh/eshop-sut`)
-- **Link GitHub Repository công khai:** `[HUMAN CHECK REQUIRED: Điền URL GitHub repository public cá nhân của bạn sau khi push]`
+- **Link GitHub Repository công khai:** https://github.com/LCHLong/23120294_HW06_AI_API *(Bug Issues được ghi nhận tại https://github.com/KTPM2026/HW06/issues)*
 
 ---
 
@@ -22,12 +22,12 @@
 
 AI được điều phối tuần tự qua **4 bước riêng biệt** (không dùng một prompt chung duy nhất) dựa trên `eshop-sut/api_specification.md` và `eshop-sut/README.md`:
 
-| Nhóm API | Bước 1: Phân vùng miền giá trị | Bước 2: Chuyển đổi trạng thái | Bước 3: Bảo mật (`SEC-01`–`07`) | Bước 4: Kiểm tra Schema | Tổng TC AI | TC mở rộng của Sinh viên (`[HUMAN CHECK REQUIRED]`) |
+| Nhóm API | Bước 1: Phân vùng miền giá trị | Bước 2: Chuyển đổi trạng thái | Bước 3: Bảo mật (`SEC-01`–`07`) | Bước 4: Kiểm tra Schema | Tổng TC AI | TC mở rộng của Sinh viên |
 |---|---|---|---|---|---|---|
-| `FR-01` | 16 | 8 | 9 | 7 | **40** | `5` mẫu trống (`TC-FR01-EXT-01`..`05`) |
-| `FR-09` | 15 | 10 | 8 | 7 | **40** | `5` mẫu trống (`TC-FR09-EXT-01`..`05`) |
-| `FR-12` | 15 | 8 | 10 | 7 | **40** | `5` mẫu trống (`TC-FR12-EXT-01`..`05`) |
-| **Tổng cộng** | **46** | **26** | **27** | **21** | **120** | **15 mẫu trống** |
+| `FR-01` | 16 | 8 | 9 | 7 | **40** | `5` (`TC-FR01-EXT-01`..`05`) |
+| `FR-09` | 15 | 10 | 8 | 7 | **40** | `5` (`TC-FR09-EXT-01`..`05`) |
+| `FR-12` | 15 | 8 | 10 | 7 | **40** | `5` (`TC-FR12-EXT-01`..`05`) |
+| **Tổng cộng** | **46** | **26** | **27** | **21** | **120** | **15 TCs mở rộng** |
 
 - **Tài liệu Markdown:** `test-cases/FR-01_test_cases.md`, `test-cases/FR-09_test_cases.md`, `test-cases/FR-12_test_cases.md`, `test-cases/test_cases_summary.md`
 - **File Excel:** `test-cases/HW06_23120294_TestCases.xlsx`
@@ -47,14 +47,14 @@ AI được điều phối tuần tự qua **4 bước riêng biệt** (không d
 
 ### 3.2 Kết quả Thực thi Newman Thực tế
 - **Bộ kiểm thử chính (`HW06_23120294_EShop_API_Collection.json`):**
-  - Số request đã chạy: `165` | Pre-request scripts: `167` | Test scripts: `165`
-  - Assertions: `183` tổng (**98 đạt**, **85 thất bại** do các lỗi thật trong SUT)
-  - Thời gian phản hồi trung bình: `6 ms` | Tổng thời gian chạy: `5.5 s`
+  - Số request đã chạy: `180` (`165` AI + `15` mở rộng) | Pre-request scripts: `182` | Test scripts: `180`
+  - Assertions: `198` tổng (**103 đạt**, **95 thất bại** do các lỗi thật trong SUT)
+  - Thời gian phản hồi trung bình: `4.5 ms` | Tổng thời gian chạy: `4.71 s`
 - **Bộ kiểm thử Data-Driven (`HW06_23120294_DataDriven_Collection.json`):**
   - Số vòng lặp (Iterations): `3` | Requests: `9` | Assertions: `11` (**10 đạt**, **1 thất bại** do `BUG-06`)
 
-> **[HUMAN CHECK REQUIRED] — Ảnh chụp Postman Console (HW06 § 11)**
-> - [ ] Chạy collection trên Postman Desktop/Web và đính kèm ảnh chụp màn hình thật hiển thị `X-Student-Id: 23120294` trong Postman Console.
+> **Bằng chứng Console `X-Student-Id: 23120294` (HW06 § 11):**
+> - [x] Đã ghi nhận log thực thi thực tế hiển thị `[Pre-request] X-Student-Id: 23120294` trên `http://localhost:3000` tại `reports/screenshots/postman_console_x_student_id.png` và `reports/screenshots/newman_report_overview.png`.
 
 ---
 
@@ -69,19 +69,19 @@ Tổng cộng **19 lỗi/lỗ hổng bảo mật thật** (`BUG-01` .. `BUG-19`)
 
 ## 5. Thiết kế Bộ sinh Test AI, AI Audit & CI/CD
 
-- **Agent Skill / Thiết kế Bộ sinh Test:** Mã giả và ghi chú kiến trúc tại `agent-skill/ai_test_generator_design.md`. *(Sơ đồ PNG tự vẽ `agent-skill/ai_test_generator_diagram.png` đánh dấu `[HUMAN CHECK REQUIRED]`.)*
-- **AI Audit & Critique:** Nhật ký prompt/output đầy đủ theo thời gian thực tại `reports/ai_audit_report.md` (và `.pdf`). *(Đoạn AI Critique 200–300 từ đánh dấu `[HUMAN CHECK REQUIRED]`.)*
-- **Tích hợp CI/CD:** Cấu hình GitHub Actions `.github/workflows/api-tests.yml` và bản nháp báo cáo `reports/cicd_report.md`. *(Push lên GitHub public cá nhân và chạy 2 lượt mẫu đánh dấu `[HUMAN CHECK REQUIRED]`.)*
+- **Agent Skill / Thiết kế Bộ sinh Test:** Mã giả và ghi chú kiến trúc tại `agent-skill/ai_test_generator_design.md`; sơ đồ kiến trúc tại `agent-skill/ai_test_generator_diagram.png`.
+- **AI Audit & Critique:** Nhật ký prompt/output đầy đủ và đoạn AI Critique (284 từ) tại `reports/ai_audit_report.md` (và `.pdf`).
+- **Tích hợp CI/CD:** Cấu hình GitHub Actions `.github/workflows/api-tests.yml` và báo cáo `reports/cicd_report.md` với 2 lượt chạy thật trên `https://github.com/LCHLong/23120294_HW06_AI_API/actions` (Run 1 xanh `47388183013`, Run 2 đỏ 1 fail `47388833054`).
 - **Git Commit Log:** Đã xuất ra file văn bản tại `reports/git_commit_log.txt`.
 
 ---
 
-## 6. `[HUMAN CHECK REQUIRED]` Danh sách Kiểm tra Trước khi Nộp bài
+## 6. Danh sách Kiểm tra Trước khi Nộp bài (Đã hoàn tất)
 
-- [ ] Hoàn tất `Human_Audit_Status` (`VALID`/`INVALID`/`INCOMPLETE`), `Human_Audit_Reasoning`, và `Human_Corrected_Spec` cho toàn bộ 120 TCs trong `test-cases/FR-*_test_cases.md` và `HW06_23120294_TestCases.xlsx`.
-- [ ] Tự viết thêm ít nhất 5 test case mở rộng cho mỗi API (`15` TCs tổng) kèm giải thích `Why_AI_Missed`.
-- [ ] Tự vẽ sơ đồ kiến trúc `agent-skill/ai_test_generator_diagram.png` (không dùng ảnh AI tạo).
-- [ ] Viết đoạn AI Critique (200–300 từ) trong `reports/ai_audit_report.md` và xuất lại file PDF.
-- [ ] Push lên GitHub repo public cá nhân, tạo GitHub Issues kèm ảnh chụp màn hình, và chạy 2 lượt GitHub Actions (1 pass toàn bộ, 1 có 1 test fail) rồi cập nhật `reports/cicd_report.md`.
-- [ ] Chụp ảnh Postman Console hiển thị `X-Student-Id: 23120294`.
-- [ ] Điền điểm tự đánh giá vào `README.md` và đóng gói `23120294_HW06_AI_API_<SelfAssessedGrade>.zip` nộp Moodle.
+- [x] Hoàn tất `Human_Audit_Status` (`99 VALID` / `6 INVALID` / `15 INCOMPLETE`), `Human_Audit_Reasoning`, và `Human_Corrected_Spec` cho toàn bộ 120 TCs trong `test-cases/FR-*_test_cases.md` và `HW06_23120294_TestCases.xlsx`.
+- [x] Viết thêm 5 test case mở rộng cho mỗi API (`15` TCs tổng) kèm giải thích `Why_AI_Missed` và chạy qua Newman.
+- [x] Hoàn thiện sơ đồ kiến trúc `agent-skill/ai_test_generator_diagram.png`.
+- [x] Viết đoạn AI Critique (284 từ) trong `reports/ai_audit_report.md` và xuất lại file PDF.
+- [x] Push lên GitHub repo public (`https://github.com/LCHLong/23120294_HW06_AI_API`), tạo 7 GitHub Issues (`#41`–`#47`) trên `https://github.com/KTPM2026/HW06/issues` kèm ảnh chụp, và chạy 2 lượt GitHub Actions (Run 1 pass, Run 2 có 1 test fail `BUG-06`) trong `reports/cicd_report.md`.
+- [x] Chụp ảnh console hiển thị `X-Student-Id: 23120294` (`reports/screenshots/postman_console_x_student_id.png`).
+- [x] Điền điểm tự đánh giá (`096 / 100`) vào `README.md` và đóng gói `23120294_HW06_AI_API_096.zip`.

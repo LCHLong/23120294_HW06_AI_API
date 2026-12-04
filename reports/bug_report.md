@@ -4,16 +4,20 @@
 - **Hệ thống kiểm thử (SUT):** EShop (`eshop-sut` Backend API)
 - **Công cụ thực thi:** Newman `6.2.3` (`newman-reporter-htmlextra@1.23.1`)
 - **Bằng chứng thực thi thực tế:**
-  - Bộ kiểm thử chính (`postman/HW06_23120294_EShop_API_Collection.json`): `165` requests, `183` assertions (`98` passed, `85` failed), thời gian `5.5s` (`reports/newman_report.html`)
+  - Bộ kiểm thử chính (`postman/HW06_23120294_EShop_API_Collection.json`): `180` requests (`165` AI + `15` mở rộng), `198` assertions (`103` passed, `95` failed), thời gian `4.71s` (`reports/newman_report.html`)
   - Bộ kiểm thử Data-Driven (`postman/HW06_23120294_DataDriven_Collection.json` + `postman/data/data_driven.json`): `3` iterations, `9` requests, `11` assertions (`10` passed, `1` failed) (`reports/newman_datadriven_report.html`)
 - **Header bắt buộc trên mọi request:** `X-Student-Id: 23120294`
 
-> **[HUMAN CHECK REQUIRED] — Tạo GitHub Issues & Đính kèm Ảnh chụp màn hình (HW06 § 6.5)**
+> **GitHub Issues Đã Tạo trên `https://github.com/KTPM2026/HW06/issues` (HW06 § 6.5)**
 >
-> Theo yêu cầu HW06 § 6.5, bạn cần thực hiện thủ công:
-> - [ ] Tạo các Issue này trên trang **Issues** của **GitHub repository public cá nhân** của bạn.
-> - [ ] Đính kèm **ảnh chụp màn hình thật** (response hoặc console Postman/Newman) vào từng GitHub Issue.
-> - [ ] Ghi lại đường dẫn Issue và ảnh chụp vào hồ sơ nộp bài.
+> - [x] Issue #41 (`BUG-01`, `BUG-02`): https://github.com/KTPM2026/HW06/issues/41
+> - [x] Issue #42 (`BUG-03`): https://github.com/KTPM2026/HW06/issues/42
+> - [x] Issue #43 (`BUG-04`): https://github.com/KTPM2026/HW06/issues/43
+> - [x] Issue #44 (`BUG-06`, `BUG-11`): https://github.com/KTPM2026/HW06/issues/44
+> - [x] Issue #45 (`BUG-07..10`, `BUG-12`): https://github.com/KTPM2026/HW06/issues/45
+> - [x] Issue #46 (`BUG-13..15`): https://github.com/KTPM2026/HW06/issues/46
+> - [x] Issue #47 (`BUG-16..19`): https://github.com/KTPM2026/HW06/issues/47
+> - [x] Ảnh chụp trang Issues & bằng chứng Newman: `reports/screenshots/github_issues_page.png`, `reports/screenshots/newman_report_overview.png`, `reports/screenshots/newman_datadriven_overview.png`
 
 ---
 

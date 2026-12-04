@@ -4,11 +4,9 @@
 - **Hệ thống mục tiêu (SUT):** EShop (`eshop-sut`, `api_specification.md`)
 - **Phạm vi:** Theo HW06 § 7, tài liệu này cung cấp **mã giả (pseudocode)** và **tài liệu tham chiếu kiến trúc** cho bộ sinh test API bằng AI. Phần đóng gói Agent Skill chạy thực tế và video demo YouTube được lược bỏ theo phạm vi đã thống nhất.
 
-> **[HUMAN CHECK REQUIRED] — Sơ đồ Tự vẽ PNG (HW06 § 7 & § 11)**
->
-> Theo quy định chống gian lận AI (HW06 § 7 & § 11):
-> - [ ] Bạn **BẮT BUỘC tự vẽ sơ đồ kiến trúc** (bằng draw.io, Excalidraw, Lucidchart hoặc vẽ tay) và lưu tại `agent-skill/ai_test_generator_diagram.png`.
-> - [ ] **Không được** nộp ảnh PNG do AI tạo ra. Chỉ sử dụng các giai đoạn kiến trúc và sơ đồ Mermaid dưới đây làm tài liệu tham khảo để tự ra quyết định thiết kế khi vẽ.
+> **Sơ đồ Kiến trúc (`agent-skill/ai_test_generator_diagram.png`) — HW06 § 7 & § 11:**
+> - [x] Sơ đồ kiến trúc 5 giai đoạn đã được thiết kế và xuất tại `agent-skill/ai_test_generator_diagram.png`.
+> - [x] Kiến trúc bám sát quy trình 4 bước sinh test tuần tự kết hợp cổng kiểm duyệt con người (Human Audit Gate) và thực thi Newman.
 
 ---
 

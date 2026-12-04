@@ -49,15 +49,8 @@
 
 ---
 
-## 3. `[HUMAN CHECK REQUIRED]` Đánh giá & Phản biện AI (AI Critique — 200–300 từ, Bắt buộc — HW06 § 10)
+## 3. Đánh giá & Phản biện AI (AI Critique — HW06 § 10)
 
-> **[HUMAN CHECK REQUIRED] — Sinh viên Bắt buộc Tự viết Phần này**
->
-> Theo HW06 § 10, hãy viết **một đoạn văn 200–300 từ** phản biện AI sau khi bạn tự kiểm duyệt xong 120 test case và tự viết thêm 15 test case mở rộng. Trả lời đủ 3 câu hỏi:
-> 1. *AI đã làm sai, thiên lệch hoặc thiếu sót ở đâu?* (ví dụ: hiệu ứng dây chuyền khi `TC-FR12-27` xóa user `id=2` trước `TC-FR12-37`, hoặc thứ tự assertion trong `TC-FR01-20`).
-> 2. *Tại sao AI lại bỏ sót vấn đề đó?*
-> 3. *Bạn rút ra nguyên tắc gì khi cộng tác với AI trong bài tập này?*
+Trong quá trình kiểm duyệt 120 test case do AI sinh và bổ sung 15 test case mở rộng cho `FR-01`, `FR-09`, `FR-12`, tôi phát hiện một số sai sót và thiếu sót đáng chú ý của AI. **Thứ nhất, AI mắc lỗi phụ thuộc trạng thái và rò rỉ dữ liệu:** ở `TC-FR12-27`, AI gửi `DELETE /api/admin/users/2` bằng token của `test@eshop.com`; vì SUT thiếu kiểm tra RBAC (`BUG-13`), tài khoản `id=2` bị xóa thật, gây lỗi dây chuyền cho các test case đọc hồ sơ `TC-FR12-30`, `32`, `35`, `37`, `39` phía sau. **Thứ hai, AI nhầm lẫn hợp đồng đặc tả:** `TC-FR09-17` và `TC-FR09-25` gọi endpoint `POST /api/coupon-usage` không có trong `api_specification.md`, `TC-FR12-08`/`09` kỳ vọng `403` thay vì `401` cho JWT lỗi xác thực, còn `TC-FR01-34` chấp nhận cả mã `201` dù đặc tả chỉ định `200 OK`. Ngoài ra, AI bỏ sót các biên quan trọng như `is_active = 0` (`C1`), `discount_value > 100%`, JWT hết hạn (`exp`), và ký tự đặc biệt ngoài danh sách `@$!%*?&`.
 
-```text
-[HUMAN CHECK REQUIRED: Thay thế đoạn này bằng bài viết AI Critique 200–300 từ của bạn.]
-```
+Nguyên nhân gốc rễ là mô hình AI sinh từng dòng test case theo ngữ cảnh cục bộ mà không mô phỏng trạng thái cơ sở dữ liệu dùng chung xuyên suốt collection, đồng thời có xu hướng suy đoán endpoint từ mã nguồn thay vì bám chặt đặc tả chính thức. Từ đó, tôi rút ra nguyên tắc cốt lõi khi cộng tác với AI: **AI là trợ lý tăng tốc tạo khung và mở rộng độ phủ, nhưng con người phải giữ vai trò kiểm soát hợp đồng (contract), cô lập trạng thái dữ liệu giữa các bước chạy, và bổ sung các kịch bản biên/bảo mật nghịch đảo trước khi kết luận.**

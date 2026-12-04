@@ -1,4 +1,22 @@
-commit 1989506815f39acd5191a324feb90348eab10de0 (HEAD -> main)
+commit e716e1d21a565b22b071ba32bed1627de02e6537 (HEAD -> main)
+Author: LCHLong <lechihoanglong7@gmail.com>
+Date:   Sat Dec 5 01:25:12 2026 +0700
+
+    docs(screenshots): replace with real Postman Desktop Console screenshot (X-Student-Id: 23120294)
+
+ .../screenshots/postman_console_x_student_id.png   | Bin 169050 -> 279229 bytes
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit 810bccdfb50a038be1d30143ff492bbfd454bd07 (origin/main)
+Author: LCHLong <lechihoanglong7@gmail.com>
+Date:   Sat Dec 5 01:23:18 2026 +0700
+
+    docs(git): update git commit log
+
+ reports/git_commit_log.txt | 24 ++++++++++++++++++++++--
+ 1 file changed, 22 insertions(+), 2 deletions(-)
+
+commit 1989506815f39acd5191a324feb90348eab10de0
 Author: LCHLong <lechihoanglong7@gmail.com>
 Date:   Sat Dec 5 01:23:17 2026 +0700
 
@@ -9,7 +27,7 @@ Date:   Sat Dec 5 01:23:17 2026 +0700
  reports/HW06_23120294_Main_Report.pdf | Bin 589578 -> 601302 bytes
  3 files changed, 7 insertions(+), 7 deletions(-)
 
-commit 56c25c08dd9869b0488a43bb48da81ffe96546ea (origin/main)
+commit 56c25c08dd9869b0488a43bb48da81ffe96546ea
 Author: LCHLong <lechihoanglong7@gmail.com>
 Date:   Sat Dec 5 00:56:00 2026 +0700
 

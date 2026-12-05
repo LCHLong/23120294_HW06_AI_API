@@ -1,0 +1,39 @@
+HW06 – Danh sách Link GitHub Repositories & Bằng chứng Liên quan
+Sinh viên: Lê Chí Hoàng Long (23120294)
+====================================================================
+
+1. Repository nộp bài cá nhân (Public — Chứa test cases, Postman, Newman, CI/CD, báo cáo):
+   https://github.com/LCHLong/23120294_HW06_AI_API
+
+2. Repository chứa Bug Issues (19 Issues riêng lẻ #41–#59):
+   https://github.com/KTPM2026/HW06
+   https://github.com/KTPM2026/HW06/issues
+
+   Chi tiết 19 Bug Issues:
+   - BUG-01: https://github.com/KTPM2026/HW06/issues/41
+   - BUG-02: https://github.com/KTPM2026/HW06/issues/42
+   - BUG-03: https://github.com/KTPM2026/HW06/issues/43
+   - BUG-04: https://github.com/KTPM2026/HW06/issues/44
+   - BUG-05: https://github.com/KTPM2026/HW06/issues/45
+   - BUG-06: https://github.com/KTPM2026/HW06/issues/46
+   - BUG-07: https://github.com/KTPM2026/HW06/issues/47
+   - BUG-08: https://github.com/KTPM2026/HW06/issues/48
+   - BUG-09: https://github.com/KTPM2026/HW06/issues/49
+   - BUG-10: https://github.com/KTPM2026/HW06/issues/50
+   - BUG-11: https://github.com/KTPM2026/HW06/issues/51
+   - BUG-12: https://github.com/KTPM2026/HW06/issues/52
+   - BUG-13: https://github.com/KTPM2026/HW06/issues/53
+   - BUG-14: https://github.com/KTPM2026/HW06/issues/54
+   - BUG-15: https://github.com/KTPM2026/HW06/issues/55
+   - BUG-16: https://github.com/KTPM2026/HW06/issues/56
+   - BUG-17: https://github.com/KTPM2026/HW06/issues/57
+   - BUG-18: https://github.com/KTPM2026/HW06/issues/58
+   - BUG-19: https://github.com/KTPM2026/HW06/issues/59
+
+3. Repository SUT (EShop):
+   - SUT gốc (đề bài): https://github.com/ttbhanh/eshop-sut
+   - SUT mirror của nhóm (remote origin trong eshop-sut): https://github.com/KTPM2026/eshop-sut
+
+4. GitHub Actions CI/CD Runs (trên repo cá nhân):
+   - Lượt 1 (All Passing — Xanh): https://github.com/LCHLong/23120294_HW06_AI_API/actions/runs/47388183013
+   - Lượt 2 (1 Failing — Đỏ):    https://github.com/LCHLong/23120294_HW06_AI_API/actions/runs/47388833054

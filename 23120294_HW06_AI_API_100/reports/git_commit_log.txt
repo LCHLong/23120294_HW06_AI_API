@@ -1,0 +1,329 @@
+commit aca1800cb5745114bedd6ff5e8e510bce92c3bd6 (HEAD -> main)
+Author: LCHLong <lechihoanglong7@gmail.com>
+Date:   Sat Dec 5 01:35:16 2026 +0700
+
+    docs(screenshots): update BUG-01..19 with cropped Newman HTML failure cards
+
+ reports/screenshots/bugs/BUG-01.png | Bin 81610 -> 27459 bytes
+ reports/screenshots/bugs/BUG-02.png | Bin 82510 -> 30115 bytes
+ reports/screenshots/bugs/BUG-03.png | Bin 76215 -> 27468 bytes
+ reports/screenshots/bugs/BUG-04.png | Bin 74721 -> 30353 bytes
+ reports/screenshots/bugs/BUG-05.png | Bin 154441 -> 33899 bytes
+ reports/screenshots/bugs/BUG-06.png | Bin 96454 -> 34648 bytes
+ reports/screenshots/bugs/BUG-07.png | Bin 92138 -> 35894 bytes
+ reports/screenshots/bugs/BUG-08.png | Bin 81876 -> 36310 bytes
+ reports/screenshots/bugs/BUG-09.png | Bin 107187 -> 35123 bytes
+ reports/screenshots/bugs/BUG-10.png | Bin 97091 -> 36936 bytes
+ reports/screenshots/bugs/BUG-11.png | Bin 91043 -> 35024 bytes
+ reports/screenshots/bugs/BUG-12.png | Bin 98514 -> 32831 bytes
+ reports/screenshots/bugs/BUG-13.png | Bin 107175 -> 29333 bytes
+ reports/screenshots/bugs/BUG-14.png | Bin 72686 -> 30261 bytes
+ reports/screenshots/bugs/BUG-15.png | Bin 77637 -> 32294 bytes
+ reports/screenshots/bugs/BUG-16.png | Bin 77353 -> 30503 bytes
+ reports/screenshots/bugs/BUG-17.png | Bin 87109 -> 31590 bytes
+ reports/screenshots/bugs/BUG-18.png | Bin 79992 -> 30528 bytes
+ reports/screenshots/bugs/BUG-19.png | Bin 88305 -> 32099 bytes
+ 19 files changed, 0 insertions(+), 0 deletions(-)
+
+commit 7b8cf583568ea8cb5acbc9499af88e035f34b578 (origin/main)
+Author: LCHLong <lechihoanglong7@gmail.com>
+Date:   Sat Dec 5 01:25:13 2026 +0700
+
+    docs(git): update git commit log
+
+ reports/git_commit_log.txt | 22 ++++++++++++++++++++--
+ 1 file changed, 20 insertions(+), 2 deletions(-)
+
+commit e716e1d21a565b22b071ba32bed1627de02e6537
+Author: LCHLong <lechihoanglong7@gmail.com>
+Date:   Sat Dec 5 01:25:12 2026 +0700
+
+    docs(screenshots): replace with real Postman Desktop Console screenshot (X-Student-Id: 23120294)
+
+ .../screenshots/postman_console_x_student_id.png   | Bin 169050 -> 279229 bytes
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+
+commit 810bccdfb50a038be1d30143ff492bbfd454bd07
+Author: LCHLong <lechihoanglong7@gmail.com>
+Date:   Sat Dec 5 01:23:18 2026 +0700
+
+    docs(git): update git commit log
+
+ reports/git_commit_log.txt | 24 ++++++++++++++++++++++--
+ 1 file changed, 22 insertions(+), 2 deletions(-)
+
+commit 1989506815f39acd5191a324feb90348eab10de0
+Author: LCHLong <lechihoanglong7@gmail.com>
+Date:   Sat Dec 5 01:23:17 2026 +0700
+
+    docs(score): update self-assessed grade to 100/100
+
+ README.md                             |  12 ++++++------
+ reports/HW06_23120294_Main_Report.md  |   2 +-
+ reports/HW06_23120294_Main_Report.pdf | Bin 589578 -> 601302 bytes
+ 3 files changed, 7 insertions(+), 7 deletions(-)
+
+commit 56c25c08dd9869b0488a43bb48da81ffe96546ea
+Author: LCHLong <lechihoanglong7@gmail.com>
+Date:   Sat Dec 5 00:56:00 2026 +0700
+
+    docs(git): update exported Git commit log
+
+ reports/git_commit_log.txt | 52 ++++++++++++++++++++++++++++++++++++++++++++--
+ 1 file changed, 50 insertions(+), 2 deletions(-)
+
+commit d44d3883a011c41fcb37d774d2d9f58febee9ed9
+Author: LCHLong <lechihoanglong7@gmail.com>
+Date:   Sat Dec 5 00:55:05 2026 +0700
+
+    docs(issues): split into 19 individual template-compliant GitHub issues (#41..#59) with distinct evidence
+
+ README.md                                  |   2 +-
+ reports/HW06_23120294_Main_Report.md       |   4 ++--
+ reports/bug_report.md                      |  30 ++++++++++++++++++++---------
+ reports/screenshots/github_issues_page.png | Bin 188282 -> 179238 bytes
+ 4 files changed, 24 insertions(+), 12 deletions(-)
+
+commit 7a6fd2f1b21ae5c2bf1141923c01920465c6f5f5
+Author: LCHLong <lechihoanglong7@gmail.com>
+Date:   Sat Dec 5 00:51:12 2026 +0700
+
+    docs(screenshots): add 19 distinct bug evidence screenshots (BUG-01..19)
+
+ reports/screenshots/bugs/BUG-01.png | Bin 0 -> 81610 bytes
+ reports/screenshots/bugs/BUG-02.png | Bin 0 -> 82510 bytes
+ reports/screenshots/bugs/BUG-03.png | Bin 0 -> 76215 bytes
+ reports/screenshots/bugs/BUG-04.png | Bin 0 -> 74721 bytes
+ reports/screenshots/bugs/BUG-05.png | Bin 0 -> 154441 bytes
+ reports/screenshots/bugs/BUG-06.png | Bin 0 -> 96454 bytes
+ reports/screenshots/bugs/BUG-07.png | Bin 0 -> 92138 bytes
+ reports/screenshots/bugs/BUG-08.png | Bin 0 -> 81876 bytes
+ reports/screenshots/bugs/BUG-09.png | Bin 0 -> 107187 bytes
+ reports/screenshots/bugs/BUG-10.png | Bin 0 -> 97091 bytes
+ reports/screenshots/bugs/BUG-11.png | Bin 0 -> 91043 bytes
+ reports/screenshots/bugs/BUG-12.png | Bin 0 -> 98514 bytes
+ reports/screenshots/bugs/BUG-13.png | Bin 0 -> 107175 bytes
+ reports/screenshots/bugs/BUG-14.png | Bin 0 -> 72686 bytes
+ reports/screenshots/bugs/BUG-15.png | Bin 0 -> 77637 bytes
+ reports/screenshots/bugs/BUG-16.png | Bin 0 -> 77353 bytes
+ reports/screenshots/bugs/BUG-17.png | Bin 0 -> 87109 bytes
+ reports/screenshots/bugs/BUG-18.png | Bin 0 -> 79992 bytes
+ reports/screenshots/bugs/BUG-19.png | Bin 0 -> 88305 bytes
+ 19 files changed, 0 insertions(+), 0 deletions(-)
+
+commit 27374f63b46e0979c4e93a33d4459b9df4e6c216
+Author: LCHLong <lechihoanglong7@gmail.com>
+Date:   Sat Dec 5 00:44:23 2026 +0700
+
+    docs(git): export final Git commit log
+
+ reports/git_commit_log.txt | 105 ++++++++++++++++++++++++++++++++++++++++-----
+ 1 file changed, 94 insertions(+), 11 deletions(-)
+
+commit 1af521b02b607590602489c4fe46a9e010bf422a
+Author: LCHLong <lechihoanglong7@gmail.com>
+Date:   Sat Dec 5 00:44:17 2026 +0700
+
+    docs(reports): finalize Main Report, AI Audit PDF, Bug Report links, CI/CD evidence, and README
+
+ README.md                                  |  29 ++++++++++---------
+ reports/HW06_23120294_Main_Report.md       |  44 ++++++++++++++---------------
+ reports/HW06_23120294_Main_Report.pdf      | Bin 264009 -> 589578 bytes
+ reports/ai_audit_report.pdf                | Bin 222187 -> 462969 bytes
+ reports/bug_report.md                      |  16 +++++++----
+ reports/cicd_report.md                     |  18 ++++++------
+ reports/screenshots/ci_run1_passing.png    | Bin 0 -> 434822 bytes
+ reports/screenshots/ci_run2_failing.png    | Bin 0 -> 440566 bytes
+ reports/screenshots/github_issues_page.png | Bin 0 -> 188282 bytes
+ 9 files changed, 55 insertions(+), 52 deletions(-)
+
+commit 8565c47f039e9d0ec2b4a984fc6d5501d880ecfd
+Author: LCHLong <lechihoanglong7@gmail.com>
+Date:   Sat Dec 5 00:36:30 2026 +0700
+
+    ci(github-actions): run data-driven suite for Run 2 (1 failing assertion: BUG-06)
+
+ .github/workflows/api-tests.yml | 8 ++++----
+ 1 file changed, 4 insertions(+), 4 deletions(-)
+
+commit 990403bfa66444d5abb0c9823990f2fb900fd754
+Author: LCHLong <lechihoanglong7@gmail.com>
+Date:   Sat Dec 5 00:32:22 2026 +0700
+
+    ci(github-actions): configure passing smoke suite for Run 1 (green)
+
+ .github/workflows/api-tests.yml | 18 +++++++++---------
+ 1 file changed, 9 insertions(+), 9 deletions(-)
+
+commit 17c8e61493ac1e2ecd179cbdea3f31394590f0e3
+Author: LCHLong <lechihoanglong7@gmail.com>
+Date:   Sat Dec 5 00:32:09 2026 +0700
+
+    test(newman): execute 15 extended TCs with Newman and capture console/HTML screenshots
+
+ postman/HW06_23120294_EShop_API_Collection.json    |  5664 +-
+ reports/newman_datadriven_report.html              |   504 +-
+ reports/newman_report.html                         | 17425 ++--
+ reports/newman_results.json                        | 80049 +++++++++++--------
+ reports/screenshots/newman_datadriven_overview.png |   Bin 0 -> 109553 bytes
+ reports/screenshots/newman_report_overview.png     |   Bin 0 -> 121631 bytes
+ .../screenshots/postman_console_x_student_id.png   |   Bin 0 -> 169050 bytes
+ 7 files changed, 62334 insertions(+), 41308 deletions(-)
+
+commit 9d338fececb27c1250ef65687f146c6e8bbe7e85
+Author: LCHLong <lechihoanglong7@gmail.com>
+Date:   Sat Dec 5 00:32:08 2026 +0700
+
+    docs(agent-skill,audit): add architecture diagram and 284-word AI Critique
+
+ agent-skill/ai_test_generator_design.md   |   8 +++-----
+ agent-skill/ai_test_generator_diagram.png | Bin 0 -> 307062 bytes
+ reports/ai_audit_report.md                |  17 +++++------------
+ 3 files changed, 8 insertions(+), 17 deletions(-)
+
+commit 968fba7f85b5ad6162e09dbd730d8a5803d6c750
+Author: LCHLong <lechihoanglong7@gmail.com>
+Date:   Sat Dec 5 00:32:07 2026 +0700
+
+    audit(test-cases): complete human audit of 120 AI TCs and add 15 extended TCs
+
+ test-cases/FR-01_test_cases.md          |  98 ++++++++++++++++----------------
+ test-cases/FR-09_test_cases.md          |  94 +++++++++++++++---------------
+ test-cases/FR-12_test_cases.md          |  94 +++++++++++++++---------------
+ test-cases/HW06_23120294_TestCases.xlsx | Bin 31760 -> 40853 bytes
+ test-cases/test_cases_summary.md        |  16 +++---
+ 5 files changed, 150 insertions(+), 152 deletions(-)
+
+commit 8b45ab0c2beef01ee5f3afdc2c47c250a2801244
+Author: LCHLong <lechihoanglong7@gmail.com>
+Date:   Tue Dec 1 11:45:05 2026 +0700
+
+    docs(git): update exported Git commit log
+
+ reports/git_commit_log.txt | 29 +++++++++++++++++++++++++++++
+ 1 file changed, 29 insertions(+)
+
+commit b80dd58170dd73acad60d05018996b72b2d604f8
+Author: LCHLong <lechihoanglong7@gmail.com>
+Date:   Tue Dec 1 11:45:04 2026 +0700
+
+    docs(vi): translate all reports, README, design notes, and human-check instructions to Vietnamese
+
+ README.md                               |  52 ++++-----
+ agent-skill/ai_test_generator_design.md |  50 ++++-----
+ reports/HW06_23120294_Main_Report.md    | 112 +++++++++----------
+ reports/HW06_23120294_Main_Report.pdf   | Bin 248275 -> 264009 bytes
+ reports/ai_audit_report.md              |  94 ++++++++--------
+ reports/ai_audit_report.pdf             | Bin 203874 -> 222187 bytes
+ reports/bug_report.md                   | 192 ++++++++++++++++----------------
+ reports/cicd_report.md                  |  40 +++----
+ test-cases/FR-01_test_cases.md          |  12 +-
+ test-cases/FR-09_test_cases.md          |  12 +-
+ test-cases/FR-12_test_cases.md          |  12 +-
+ test-cases/test_cases_summary.md        | 110 ++++++------------
+ 12 files changed, 319 insertions(+), 367 deletions(-)
+
+commit 883066653978455b2a97fa11fbf27dccf62e90b2
+Author: LCHLong <lechihoanglong7@gmail.com>
+Date:   Tue Dec 1 11:40:58 2026 +0700
+
+    docs(git): export step-by-step Git commit log
+
+ reports/git_commit_log.txt | 95 ++++++++++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 95 insertions(+)
+
+commit 062dc2b6d5b90e0a2cdbc93e7d92f0d893717ad8
+Author: LCHLong <lechihoanglong7@gmail.com>
+Date:   Tue Dec 1 11:40:58 2026 +0700
+
+    ci(github-actions): add Newman CI/CD workflow and CI/CD report draft
+
+ .github/workflows/api-tests.yml | 58 +++++++++++++++++++++++++++++++++++++++++
+ reports/cicd_report.md          | 32 +++++++++++++++++++++++
+ 2 files changed, 90 insertions(+)
+
+commit 9567c86d59f564654dd8bceb76f3ab4678256eb1
+Author: LCHLong <lechihoanglong7@gmail.com>
+Date:   Tue Dec 1 11:40:58 2026 +0700
+
+    docs(reports): add AI test-generator design, AI Audit Report, Main Report, and README
+
+ README.md                               |  49 ++++++++++++++++
+ agent-skill/ai_test_generator_design.md |  96 ++++++++++++++++++++++++++++++++
+ reports/HW06_23120294_Main_Report.md    |  87 +++++++++++++++++++++++++++++
+ reports/HW06_23120294_Main_Report.pdf   | Bin 0 -> 248275 bytes
+ reports/ai_audit_report.md              |  63 +++++++++++++++++++++
+ reports/ai_audit_report.pdf             | Bin 0 -> 203874 bytes
+ 6 files changed, 295 insertions(+)
+
+commit 94558766b4a3bc7b2eb6a6c47682ad648c708c82
+Author: LCHLong <lechihoanglong7@gmail.com>
+Date:   Tue Dec 1 11:40:58 2026 +0700
+
+    test(newman): add real Newman HTML/JSON reports and documented bug report (BUG-01..19)
+
+ reports/bug_report.md                 |    114 +
+ reports/newman_datadriven_report.html |   3361 +
+ reports/newman_report.html            |  45341 +++++
+ reports/newman_results.json           | 309762 +++++++++++++++++++++++++++++++
+ 4 files changed, 358578 insertions(+)
+
+commit 9b4ee24930cf7f01cba0c877e3a5969d05f5e9b5
+Author: LCHLong <lechihoanglong7@gmail.com>
+Date:   Tue Dec 1 11:40:58 2026 +0700
+
+    test(postman): add Postman collection, environment, and data-driven suite (X-Student-Id 23120294)
+
+ postman/HW06_23120294_DataDriven_Collection.json   |  115 +
+ postman/HW06_23120294_EShop_API_Collection.json    | 2309 ++++++++++++++++++++
+ .../HW06_23120294_Local.postman_environment.json   |   61 +
+ postman/data/data_driven.json                      |   26 +
+ 4 files changed, 2511 insertions(+)
+
+commit 52ef8073b59da3987ce1ee187da627dbbd60dfcd
+Author: LCHLong <lechihoanglong7@gmail.com>
+Date:   Tue Dec 1 11:40:57 2026 +0700
+
+    docs(test-cases): add test summary and Excel workbook (120 AI TCs)
+
+ test-cases/HW06_23120294_TestCases.xlsx | Bin 0 -> 31760 bytes
+ test-cases/test_cases_summary.md        |  97 ++++++++++++++++++++++++++++++++
+ 2 files changed, 97 insertions(+)
+
+commit d3b1cd55b8b2042228215a49e861d8bc5096154f
+Author: LCHLong <lechihoanglong7@gmail.com>
+Date:   Tue Dec 1 11:40:57 2026 +0700
+
+    test(FR-12): add 40 AI-generated API test cases for Access Control
+
+ test-cases/FR-12_test_cases.md | 87 ++++++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 87 insertions(+)
+
+commit 506fdb66a7ab66012e50275ad4013f1b9bebbc86
+Author: LCHLong <lechihoanglong7@gmail.com>
+Date:   Tue Dec 1 11:40:57 2026 +0700
+
+    test(FR-09): add 40 AI-generated API test cases for Discount Coupons
+
+ test-cases/FR-09_test_cases.md | 87 ++++++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 87 insertions(+)
+
+commit 1890f781c4373eb3a9ce25ac68bcf45703dfd878
+Author: LCHLong <lechihoanglong7@gmail.com>
+Date:   Tue Dec 1 11:40:57 2026 +0700
+
+    test(FR-01): add 40 AI-generated API test cases for Account Registration
+
+ test-cases/FR-01_test_cases.md | 87 ++++++++++++++++++++++++++++++++++++++++++
+ 1 file changed, 87 insertions(+)
+
+commit 172cc4dc537804296978ce51ad1b81d37f772c4a
+Author: LCHLong <lechihoanglong7@gmail.com>
+Date:   Tue Dec 1 10:37:32 2026 +0700
+
+    feat: add homework documentation, API testing materials, and test artifacts
+
+ .agents/rules/hw06-long.md   |  13 +++++++++++++
+ 2026.HW06.API Testing_En.pdf | Bin 0 -> 455391 bytes
+ eshop-sut                    |   1 +
+ 3 files changed, 14 insertions(+)

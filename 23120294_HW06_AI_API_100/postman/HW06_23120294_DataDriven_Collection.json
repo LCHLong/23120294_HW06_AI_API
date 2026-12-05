@@ -1,0 +1,115 @@
+{
+  "info": {
+    "name": "HW06_23120294_DataDriven_Coupons",
+    "_postman_id": "hw06-23120294-dd-col",
+    "description": "Data-driven Postman Collection for FR-09 Discount Coupons (used with postman/data/data_driven.json). Injects X-Student-Id: 23120294 on every request.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "event": [
+    {
+      "listen": "prerequest",
+      "script": {
+        "type": "text/javascript",
+        "exec": [
+          "const sid = pm.environment.get('studentId') || '23120294';",
+          "pm.request.headers.upsert({ key: 'X-Student-Id', value: sid });",
+          "if (!pm.environment.get('runId')) { pm.environment.set('runId', Date.now().toString()); }",
+          "console.log('[DataDriven Pre-request] X-Student-Id:', sid, 'URL:', pm.request.url.toString());"
+        ]
+      }
+    }
+  ],
+  "item": [
+    {
+      "name": "DD-Setup Register Fresh User",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('Register fresh DD user succeeds (200/201)', function () {",
+              "  pm.expect(pm.response.code).to.be.oneOf([200, 201]);",
+              "});"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"name\":\"DD User\",\"email\":\"long.dd.{{runId}}.{{case_id}}@example.com\",\"password\":\"Password123!\",\"confirmPassword\":\"Password123!\"}"
+        },
+        "url": "{{baseUrl}}/api/register"
+      }
+    },
+    {
+      "name": "DD-Setup Login Fresh User",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test('Login fresh DD user returns token', function () {",
+              "  pm.response.to.have.status(200);",
+              "  const json = pm.response.json();",
+              "  pm.expect(json.token).to.be.a('string').and.not.empty;",
+              "  pm.environment.set('ddUserToken', json.token);",
+              "});"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"email\":\"long.dd.{{runId}}.{{case_id}}@example.com\",\"password\":\"Password123!\"}"
+        },
+        "url": "{{baseUrl}}/api/login"
+      }
+    },
+    {
+      "name": "DD-Run Apply Coupon",
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "const expectedStatus = Number(pm.iterationData.get('expected_status'));",
+              "const expectedDiscount = Number(pm.iterationData.get('expected_discount'));",
+              "const expectedFinal = Number(pm.iterationData.get('expected_final'));",
+              "pm.test('Data-driven status matches ' + expectedStatus, function () {",
+              "  pm.response.to.have.status(expectedStatus);",
+              "});",
+              "if (expectedStatus === 200) {",
+              "  pm.test('Data-driven discount & final_amount match', function () {",
+              "    const json = pm.response.json();",
+              "    pm.expect(json.discount_amount).to.eql(expectedDiscount);",
+              "    pm.expect(json.final_amount).to.eql(expectedFinal);",
+              "  });",
+              "}"
+            ]
+          }
+        }
+      ],
+      "request": {
+        "method": "POST",
+        "header": [
+          { "key": "Content-Type", "value": "application/json" },
+          { "key": "Authorization", "value": "Bearer {{ddUserToken}}" }
+        ],
+        "body": {
+          "mode": "raw",
+          "raw": "{\"code\":\"{{coupon_code}}\",\"total_amount\":{{total_amount}}}"
+        },
+        "url": "{{baseUrl}}/api/apply-coupon"
+      }
+    }
+  ]
+}

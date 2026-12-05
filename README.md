@@ -38,7 +38,7 @@
 
 - `test-cases/`: `FR-01_test_cases.md`, `FR-09_test_cases.md`, `FR-12_test_cases.md`, `test_cases_summary.md`, `HW06_23120294_TestCases.xlsx`
 - `postman/`: `HW06_23120294_EShop_API_Collection.json`, `HW06_23120294_Local.postman_environment.json`, `HW06_23120294_DataDriven_Collection.json`, `data/data_driven.json`
-- `reports/`: `HW06_23120294_Main_Report.md` (+ `.pdf`), `ai_audit_report.md` (+ `.pdf`), `bug_report.md`, `cicd_report.md`, `newman_report.html`, `newman_datadriven_report.html`, `newman_results.json`, `git_commit_log.txt`
+- `reports/`: `HW06_23120294_Main_Report.md` (+ `.pdf`), `ai_audit_report.md` (+ `.pdf`), `bug_report.md` (+ `.pdf`), `cicd_report.md` (+ `.pdf`), `newman_report.html`, `newman_datadriven_report.html`, `newman_results.json`, `git_commit_log.txt`, `github_links.txt`
 - `agent-skill/`: `ai_test_generator_design.md` *(đặt file sơ đồ tự vẽ `ai_test_generator_diagram.png` vào đây)*
 - `.github/workflows/`: `api-tests.yml`
 

@@ -1,0 +1,58 @@
+name: HW06 API Tests (Newman)
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  api-tests:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Ensure EShop SUT is present
+        run: |
+          if [ ! -f "eshop-sut/backend/package.json" ]; then
+            rm -rf eshop-sut
+            git clone https://github.com/KTPM2026/eshop-sut.git eshop-sut
+          fi
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Install SUT backend dependencies & Newman
+        run: |
+          cd eshop-sut/backend
+          npm ci || npm install
+          npm install -g newman newman-reporter-htmlextra
+
+      - name: Start EShop SUT backend server
+        run: |
+          cd eshop-sut/backend
+          cp database.sqlite.bak database.sqlite || node database.js
+          nohup node server.js > /tmp/eshop.log 2>&1 &
+          sleep 3
+          curl -f http://localhost:3000/api/products
+
+      - name: Run Newman Data-Driven Suite (1 Failing Assertion - BUG-06)
+        run: |
+          mkdir -p reports
+          newman run postman/HW06_23120294_DataDriven_Collection.json \
+            -e postman/HW06_23120294_Local.postman_environment.json \
+            -d postman/data/data_driven.json \
+            -r cli,htmlextra \
+            --reporter-htmlextra-export reports/ci_newman_datadriven.html
+
+      - name: Upload Newman HTML Reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: newman-reports-23120294
+          path: reports/ci_newman_*.html

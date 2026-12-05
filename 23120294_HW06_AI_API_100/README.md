@@ -1,7 +1,7 @@
 # HW06 – Kiểm thử API (`23120294` — Lê Chí Hoàng Long)
 
 - **Sinh viên:** Lê Chí Hoàng Long (`23120294`)
-- **Hệ thống kiểm thử (SUT):** EShop (`https://github.com/ttbhanh/eshop-sut`)
+- **Hệ thống kiểm thử (SUT):** EShop (`https://github.com/ttbhanh/eshop-sut` — mirror nhóm: `https://github.com/KTPM2026/eshop-sut`)
 - **3 API phụ trách:** `FR-01` (Đăng ký tài khoản), `FR-09` (Mã giảm giá), `FR-12` (Kiểm soát truy cập)
 - **Link GitHub Repository công khai:** https://github.com/LCHLong/23120294_HW06_AI_API
 - **Link GitHub Bug Issues (SUT):** https://github.com/KTPM2026/HW06/issues (`#41`–`#59`, mỗi bug 1 issue riêng)
@@ -18,7 +18,7 @@
 | **Số Request đã thực thi qua Newman (Bộ chính)** | `180` | `165` AI + `15` mở rộng (`198` assertions) |
 | **Số Assertion Đạt (Passed)** | `103` | Cộng thêm `10 / 11` passed ở bộ Data-Driven (`3` iterations) |
 | **Số Assertion Thất bại (Failed)** | `95` | Cộng thêm `1 / 11` failed ở bộ Data-Driven (`BUG-06`) |
-| **Số Lỗi thật phát hiện được (Bugs)** | `19` | `BUG-01` .. `BUG-19` được ghi nhận chi tiết tại `reports/bug_report.md` |
+| **Số Lỗi thật phát hiện được (Bugs)** | `19` | `BUG-01` .. `BUG-19` được ghi nhận chi tiết tại `reports/HW06_23120294_Bug_Report.md` |
 
 ---
 
@@ -38,8 +38,8 @@
 
 - `test-cases/`: `FR-01_test_cases.md`, `FR-09_test_cases.md`, `FR-12_test_cases.md`, `test_cases_summary.md`, `HW06_23120294_TestCases.xlsx`
 - `postman/`: `HW06_23120294_EShop_API_Collection.json`, `HW06_23120294_Local.postman_environment.json`, `HW06_23120294_DataDriven_Collection.json`, `data/data_driven.json`
-- `reports/`: `HW06_23120294_Main_Report.md` (+ `.pdf`), `ai_audit_report.md` (+ `.pdf`), `bug_report.md` (+ `.pdf`), `cicd_report.md` (+ `.pdf`), `newman_report.html`, `newman_datadriven_report.html`, `newman_results.json`, `git_commit_log.txt`, `github_links.txt`
-- `agent-skill/`: `ai_test_generator_design.md` *(đặt file sơ đồ tự vẽ `ai_test_generator_diagram.png` vào đây)*
+- `reports/`: `HW06_23120294_Main_Report.md` (+ `.pdf`), `ai_audit_report.md` (+ `.pdf`), `HW06_23120294_Bug_Report.md` (+ `.pdf`), `HW06_23120294_CICD_Report.md` (+ `.pdf`), `newman_report.html`, `newman_datadriven_report.html`, `newman_results.json`, `git_commit_log.txt`, `github_links.txt`
+- `agent-skill/`: `ai_test_generator_design.md`, `ai_test_generator_diagram.png`
 - `.github/workflows/`: `api-tests.yml`
 
 ---

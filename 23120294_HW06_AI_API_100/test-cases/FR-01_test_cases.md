@@ -15,9 +15,9 @@
 
 ---
 
-> **[HUMAN CHECK REQUIRED] — Hướng dẫn Kiểm duyệt của Sinh viên (Cột 13–15)**
+> **Kết quả Kiểm duyệt của Sinh viên (Cột 13–15 — Đã hoàn tất)**
 >
-> Theo HW06 § 6.2, sinh viên BẮT BUỘC tự kiểm duyệt **từng** test case do AI sinh bên dưới trước khi nộp bài:
+> Theo HW06 § 6.2, sinh viên đã trực tiếp kiểm duyệt **từng** test case do AI sinh bên dưới (`33 VALID`, `1 INVALID`, `6 INCOMPLETE`):
 > - [x] **`Human_Audit_Status`**: Gán nhãn chính xác là `VALID`, `INVALID`, hoặc `INCOMPLETE`.
 > - [x] **`Human_Audit_Reasoning`**: Giải thích lý do vì sao test case là `VALID`, `INVALID`, hoặc `INCOMPLETE` (đối chiếu `eshop-sut/api_specification.md` và `eshop-sut/README.md`).
 > - [x] **`Human_Corrected_Spec`**: Nếu là `INVALID` hoặc `INCOMPLETE`, ghi lại dữ liệu đầu vào, mã trạng thái hoặc assertion đã chỉnh sửa (để trống nếu `VALID`).
@@ -72,11 +72,11 @@
 
 ---
 
-## [HUMAN CHECK REQUIRED] Extended Test Cases (To Be Added by Student)
+## Extended Test Cases (Added by Student — Completed)
 
-> **[HUMAN CHECK REQUIRED] — Student Extension Instructions (HW06 § 6.3)**
+> **Test Case Mở rộng của Sinh viên (HW06 § 6.3 — Đã hoàn tất 5/5)**
 >
-> Per HW06 § 6.3, the student MUST manually author **at least 5 extended test cases** for `FR-01` that AI missed (focusing on edge cases, state transitions, and security checks) and explain `Why_AI_Missed` (prompt quality, model limitations, or API characteristics). Leave nothing fabricated; fill every blank cell below during human review.
+> Theo HW06 § 6.3, sinh viên đã tự bổ sung **5 test case mở rộng** cho `FR-01` mà AI bỏ sót (tập trung vào edge cases, state transitions và security checks) kèm giải thích `Why_AI_Missed`.
 
 | TC_ID | API_Group | Category_Focus | Title | Endpoint | Auth_Context | Preconditions | Request_Headers | Request_Payload | Expected_Status | Expected_Response_Schema_And_Assertions | SEC_Tag | Why_AI_Missed |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
